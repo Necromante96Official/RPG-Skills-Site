@@ -1,6 +1,196 @@
 /* Gerado por tools/build.py a partir de release-notes/*.md. Não edite à mão. */
 window.RPG_CHANGELOG = [
   {
+    "version": "4.7",
+    "tag": "new",
+    "tagClass": "major",
+    "tagKey": "changelog.tag.new",
+    "pt": {
+      "title": "🌟 Atualização 4.7 - RPG Skills 🌟",
+      "sections": [
+        {
+          "heading": "✨ Novidades",
+          "items": [
+            "<strong>Visual do jogo:</strong> as janelas do RPG Skills (Status, Classes, Loja, Necromancia, Reino e configurações) agora usam o visual do próprio Necesse.",
+            "<strong>Visual do jogo:</strong> as janelas seguem o tema de interface que você escolheu no jogo (Ghost, Primal ou Legacy).",
+            "<strong>Visual do jogo:</strong> os cartões, as linhas escolhidas e as divisórias são as mesmas das janelas do jogo.",
+            "<strong>Janela nova:</strong> a janela do RPG Skills foi reorganizada. A barra da esquerda mostra sempre o seu nível, a barra de XP e os pontos para gastar, e as abas ganharam ícones.",
+            "<strong>Janela nova:</strong> a aba Status mostra os bônus em duas colunas.",
+            "<strong>Janela nova:</strong> a aba Classes virou uma lista, uma classe por linha com o ícone, os pontos e o nome, e o detalhe da classe escolhida ao lado.",
+            "<strong>Janela nova:</strong> a Loja mostra um item por linha, com o custo e os botões à direita. O Minerador Explosivo e a expansão da vila, que pedem muitos materiais, mostram o custo numa linha própria, sem cortar nenhum item.",
+            "<strong>Janela nova:</strong> a janela ficou maior.",
+            "<strong>Janela nova:</strong> na Necromancia, os espaços do ritual ficam em coluna à esquerda e o grimório em lista à direita, que rola sozinha sem tirar o ritual da tela.",
+            "<strong>Janela nova:</strong> o botão Zerar progressão ficou vermelho.",
+            "<strong>Janela nova:</strong> a aba, a categoria e a classe escolhidas ficam escuras, com uma marca clara ao lado, em vez do realce claro.",
+            "<strong>Barras:</strong> a barra de XP acima do inventário, a da aba Status e a dos lacaios agora são a barra do jogo, com o XP escrito dentro.",
+            "<strong>Barras:</strong> a barra acima do inventário mostra o nível e o XP num texto só (\"Nível 20   132.350 / 210.000\"), sem o quadro do nível e sem o aviso do bônus ao lado. O tempo do bônus de XP continua na aba Status.",
+            "<strong>Barras:</strong> as barras de atividade da janela Reino agora são a barra do jogo.",
+            "<strong>Painel do Ritual:</strong> o painel dos lacaios na tela agora usa a janela do jogo.",
+            "<strong>Painel do Ritual:</strong> cada espaço mostra só o ícone do lacaio, sem moldura, no tamanho dos itens. O lacaio descansando aparece apagado.",
+            "<strong>Ícones novos:</strong> os ícones das 34 classes foram redesenhados do zero, cada um mostrando o que a classe faz (a espada da Guerra, o arco do Atirador, a aljava da Redução, a caveira da Necromancia...).",
+            "<strong>Ícones novos:</strong> os ícones da Loja, do bônus de XP, do botão do RPG Skills, dos filtros do baú e dos botões do baú também foram redesenhados.",
+            "<strong>Ícones novos:</strong> todos no tamanho dos itens do jogo, sem ficar borrados.",
+            "<strong>Ícones sem moldura:</strong> na Loja e na aba Necromancia aparece só o item, sem a moldura atrás.",
+            "<strong>Ícone do baú:</strong> o ícone em cima do baú agora é só o item, flutuando, sem balão, brasão ou placa. O botão que trocava esse estilo saiu da janela do baú."
+          ]
+        },
+        {
+          "heading": "👑 Janela Reino",
+          "items": [
+            "<strong>Janela Reino:</strong> o botão Reino do menu do assentamento agora abre uma janela grande, no visual da janela do RPG Skills, por cima do menu.",
+            "<strong>Janela Reino:</strong> a barra da esquerda mostra os números do reino (colonos, avisos, com cama e fora) e as seções Visão geral, Colonos, Pedidos e Avisos e ajustes.",
+            "<strong>Colonos:</strong> a lista mostra o rosto de cada colono, a profissão, o que ele está fazendo e os avisos. Ao clicar num colono, a ficha dele aparece ao lado.",
+            "<strong>Ficha do colono:</strong> dividida em cinco abas: Resumo, Equipamento, Trabalho, Casa e Colono.",
+            "<strong>Ficha do colono:</strong> a aba Equipamento mostra a arma, a armadura e os cosméticos que o colono está usando.",
+            "<strong>Ficha do colono:</strong> mostra a qualidade de vida, a felicidade, a fome, os avisos, o pedido de equipamento e o que ele está pensando.",
+            "<strong>Ficha do colono:</strong> comandos direto na ficha: seguir você, ficar de guarda onde está, dispensar ordens e se esconder com pouca vida.",
+            "<strong>Ficha do colono:</strong> as prioridades de trabalho de cada colono. Cada clique sobe a prioridade e outro botão liga e desliga o trabalho.",
+            "<strong>Ficha do colono:</strong> escolher cama, mostrar onde o colono está, a zona permitida e a dieta.",
+            "<strong>Ficha do colono:</strong> o equipamento: escolher o próprio equipamento nos baús, preferir conjuntos completos, o estilo e o filtro de equipamento, com os botões de estilo.",
+            "<strong>Ficha do colono:</strong> renomear, mudar de assentamento e expulsar (expulsar pede um segundo clique para confirmar).",
+            "<strong>Estilo de todos:</strong> o botão que muda o estilo de todos os colonos fica em cima da lista de colonos.",
+            "<strong>Pedidos:</strong> o \"Sempre liberar\" fica no topo da seção Pedidos, e cada pedido tem o botão Ver colono.",
+            "<strong>Pedidos:</strong> Liberar, Recusar e Sempre liberar mudam na hora, sem esperar.",
+            "<strong>Aviso de pedido:</strong> clicar no aviso abre a janela Reino direto nos pedidos.",
+            "<strong>Rosto do jogador:</strong> a janela do RPG Skills mostra o rosto do seu personagem ao lado do nome."
+          ]
+        },
+        {
+          "heading": "🏰 Colonos e Mestre dos Reinos",
+          "items": [
+            "<strong>Traços do colono:</strong> a ficha mostra todos os traços do colono, cada um com a cor da sua nota (de S a D, pela felicidade que ele pode dar). Na lista de colonos, a letra do melhor traço aparece ao lado do nome.",
+            "<strong>Traços do colono:</strong> a aba Casa mostra o que cada traço pede no quarto e se já tem, se falta ou se algo atrapalha.",
+            "<strong>Traços do colono:</strong> nas prioridades de trabalho, o trabalho que o traço do colono gosta fica em destaque (o Lenhador corta árvores, o Jardineiro planta e aduba).",
+            "<strong>Profissão e traços combinando:</strong> os traços agora fazem sentido com a profissão. O Mago tem o traço Mago e não é Lenhador; o Caçador é Arqueiro e pode ser Lenhador; o Guarda é Guerreiro.",
+            "<strong>Profissão e traços combinando:</strong> cada profissão tem os traços que combinam com ela, que aparecem 3 vezes mais (o Mago, Maníaco dos Glifos e Caseiro; o Fazendeiro, Jardineiro e Ecologista; o Explorador, Aventureiro e Viajante), e os que não combinam, que nunca aparecem (o Caçador não é Caseiro). Os colonos que você já tem trocam só o traço que não combina, uma vez. Dá para desligar nas configurações do mod.",
+            "<strong>Estilo: a classe define:</strong> novo estilo de equipamento. O colono procura a arma e a armadura do estilo da profissão dele (o Mago, magia; o Caçador, distância; o Guarda, corpo a corpo).",
+            "<strong>Mestre dos Reinos nível 1:</strong> os colonos andam 50% mais rápido em pisos e caminhos, e preferem andar por eles.",
+            "<strong>Mestre dos Reinos nível 2:</strong> os colonos da sua party ganham os bônus dos seus acessórios (menos os de resiliência).",
+            "<strong>Mestre dos Reinos nível 3:</strong> a loja de cada colono vende até 6 equipamentos do estilo da profissão dele que você já obteve no jogo (o Mago vende varinhas e armaduras mágicas), e tudo o que ela já vendia tem o dobro de estoque.",
+            "<strong>Mestre dos Reinos, traços melhores:</strong> a cada nível, os traços ruins saem dos colonos e entram outros melhores no lugar, de preferência os que combinam com a profissão. Nível 1: Estressado e Desajeitado. Nível 2: Dependente do clima e Ajudante contratado. Nível 3: Pacifista em quem luta e Sanguinário em quem não luta. Nível 4: Turista, Aventureiro, Vingativo e Expedicionário. Nível 5: Colega de quarto, Amante da Praia e Prato Favorito. Nos níveis 4 e 5, quem combina com a profissão fica (o Explorador continua Aventureiro).",
+            "Cada bônus novo do Mestre dos Reinos pode ser desligado nas configurações do mod."
+          ]
+        },
+        {
+          "heading": "🛠️ Qualidade de vida",
+          "items": [
+            "<strong>Felicidade para todos do quarto:</strong> cada objeto de felicidade vale para todo colono que dorme no quarto, e cada tipo diferente soma (dois iguais contam uma vez). Dá para desligar nas configurações do mod.",
+            "Os textos do RPG Skills usam as cores do tema do jogo e ficam legíveis em qualquer tema.",
+            "As classes mostram os pontos com as barrinhas do jogo."
+          ]
+        },
+        {
+          "heading": "🤝 Compatibilidade com o Safe Haven QOL",
+          "items": [
+            "Com o Safe Haven ligado, os recursos de colono que o RPG Skills agora tem ficam só no RPG Skills, para nada valer duas vezes: o equipamento pela classe, a nota e a cor dos traços, o destaque do trabalho do traço, os colonos mais rápidos em pisos e caminhos, os acessórios na party e o limite de venda das lojas.",
+            "A aba Felicidade e a prioridade de trabalho pelo traço do Safe Haven continuam ligadas.",
+            "Os quatro quadrados no centro do assentamento, que apareciam com o menu do assentamento aberto, agora vêm desligados. Dá para ligar de novo nas configurações do mod."
+          ]
+        },
+        {
+          "heading": "🐞 Correções",
+          "items": [
+            "<strong>Alcance das Estações:</strong> o alcance comprado na Loja não volta mais ao do jogo quando o mundo é fechado e aberto de novo. Quem já perdeu as compras precisa comprar de novo.",
+            "<strong>Avisos do assentamento:</strong> o colono expulso ou que mudou de assentamento sai dos avisos (como \"Aldeões estão com fome\"), em vez de ficar lá para sempre."
+          ]
+        }
+      ],
+      "note": "<strong>Bom jogo! 🎮</strong>"
+    },
+    "en": {
+      "title": "🌟 Update 4.7 - RPG Skills 🌟",
+      "sections": [
+        {
+          "heading": "✨ What's new",
+          "items": [
+            "<strong>Game look:</strong> the RPG Skills windows (Status, Classes, Shop, Necromancy, Kingdom and settings) now use Necesse's own look.",
+            "<strong>Game look:</strong> the windows follow the interface theme you picked in the game (Ghost, Primal or Legacy).",
+            "<strong>Game look:</strong> cards, selected rows and dividers are the same as in the game's windows.",
+            "<strong>New window:</strong> the RPG Skills window was reorganized. The left bar always shows your level, XP bar and points to spend, and the tabs got icons.",
+            "<strong>New window:</strong> the Status tab shows the bonuses in two columns.",
+            "<strong>New window:</strong> the Classes tab is now a list, one class per row with its icon, points and name, and the selected class details beside it.",
+            "<strong>New window:</strong> the Shop shows one item per row, with the cost and buttons on the right. The Explosive Miner and the settlement expansion, which need many materials, show their cost on a line of its own, with no item cut off.",
+            "<strong>New window:</strong> the window is bigger.",
+            "<strong>New window:</strong> in Necromancy, the ritual slots are in a column on the left and the grimoire is a list on the right that scrolls on its own, keeping the ritual on screen.",
+            "<strong>New window:</strong> the Reset progression button is now red.",
+            "<strong>New window:</strong> the selected tab, category and class are dark with a light mark beside them, instead of the light highlight.",
+            "<strong>Bars:</strong> the XP bar above the inventory, the one in the Status tab and the minions' bars are now the game's bar, with the XP written inside.",
+            "<strong>Bars:</strong> the bar above the inventory shows the level and XP in a single text (\"Level 20   132,350 / 210,000\"), with no level box and no bonus notice beside it. The XP bonus timer is still in the Status tab.",
+            "<strong>Bars:</strong> the activity bars in the Kingdom window are now the game's bar.",
+            "<strong>Ritual panel:</strong> the on-screen minion panel now uses the game's window.",
+            "<strong>Ritual panel:</strong> each slot shows only the minion icon, with no frame, at item size. A resting minion is shown faded.",
+            "<strong>New icons:</strong> the icons of all 34 classes were redrawn from scratch, each one showing what the class does (the War sword, the Marksman bow, the Reduction quiver, the Necromancy skull...).",
+            "<strong>New icons:</strong> the Shop, XP bonus, RPG Skills button, chest filter and chest button icons were redrawn too.",
+            "<strong>New icons:</strong> all at the game's item size, with no blur.",
+            "<strong>Frameless icons:</strong> the Shop and the Necromancy tab show only the item, with no frame behind it.",
+            "<strong>Chest icon:</strong> the icon above the chest is now just the item, floating, with no bubble, crest or sign. The button that changed this style was removed from the chest window."
+          ]
+        },
+        {
+          "heading": "👑 Kingdom window",
+          "items": [
+            "<strong>Kingdom window:</strong> the Kingdom button in the settlement menu now opens a large window, in the look of the RPG Skills window, on top of the menu.",
+            "<strong>Kingdom window:</strong> the left bar shows the kingdom numbers (settlers, warnings, with a bed and away) and the Overview, Settlers, Requests and Warnings and settings sections.",
+            "<strong>Settlers:</strong> the list shows each settler's face, job, what they are doing and their warnings. Click a settler to see their sheet beside it.",
+            "<strong>Settler sheet:</strong> split into five tabs: Summary, Equipment, Work, Home and Settler.",
+            "<strong>Settler sheet:</strong> the Equipment tab shows the weapon, armor and cosmetics the settler is using.",
+            "<strong>Settler sheet:</strong> shows quality of life, happiness, hunger, warnings, the equipment request and what they are thinking.",
+            "<strong>Settler sheet:</strong> commands right in the sheet: follow you, guard where they are, clear orders and hide on low health.",
+            "<strong>Settler sheet:</strong> each settler's work priorities. Each click raises the priority and another button turns the job on and off.",
+            "<strong>Settler sheet:</strong> pick a bed, show where the settler is, the allowed zone and the diet.",
+            "<strong>Settler sheet:</strong> equipment: manage their own equipment from storage, prefer complete armor sets, the style and the equipment filter, with the style buttons.",
+            "<strong>Settler sheet:</strong> rename, move to another settlement and banish (banish asks for a second click to confirm).",
+            "<strong>Everyone's style:</strong> the button that changes the style of every settler is above the settlers list.",
+            "<strong>Requests:</strong> \"Always allow\" is at the top of the Requests section, and each request has a See settler button.",
+            "<strong>Requests:</strong> Allow, Refuse and Always allow change right away, with no wait.",
+            "<strong>Request notice:</strong> clicking the notice opens the Kingdom window right on the requests.",
+            "<strong>Player face:</strong> the RPG Skills window shows your character's face beside the name."
+          ]
+        },
+        {
+          "heading": "🏰 Settlers and Realm Master",
+          "items": [
+            "<strong>Settler traits:</strong> the sheet shows all of the settler's traits, each in the color of its grade (S to D, by the happiness it can give). In the settlers list, the letter of the best trait shows beside the name.",
+            "<strong>Settler traits:</strong> the Home tab shows what each trait wants in the room, and whether it is there, missing or something is in the way.",
+            "<strong>Settler traits:</strong> in the work priorities, the job the settler's trait likes is highlighted (the Lumberjack cuts trees, the Gardener plants and fertilizes).",
+            "<strong>Profession and traits that match:</strong> traits now make sense with the profession. The Mage has the Mage trait and is not a Lumberjack; the Hunter is a Ranger and can be a Lumberjack; the Guard is a Warrior.",
+            "<strong>Profession and traits that match:</strong> each profession has traits that fit it, which show up 3 times more often (the Mage, Glyph Maniac and Indoorsy; the Farmer, Gardener and Ecologist; the Explorer, Adventurer and Voyager), and traits that don't, which never show up (the Hunter is never Indoorsy). Settlers you already have swap only the trait that doesn't fit, once. It can be turned off in the mod settings.",
+            "<strong>Style: class decides:</strong> new equipment style. The settler looks for the weapon and armor of their profession's style (the Mage, magic; the Hunter, ranged; the Guard, melee).",
+            "<strong>Realm Master level 1:</strong> settlers walk 50% faster on floors and paths, and prefer walking on them.",
+            "<strong>Realm Master level 2:</strong> settlers in your party get your trinket bonuses (except resilience ones).",
+            "<strong>Realm Master level 3:</strong> each settler's shop sells up to 6 pieces of gear of their profession's style that you already obtained in the game (the Mage sells wands and magic armor), and everything it already sold has double stock.",
+            "<strong>Realm Master, better traits:</strong> at each level, bad traits leave your settlers and better ones take their place, preferably those that fit the profession. Level 1: Stressed and Clumsy. Level 2: Weatherbound and Hired Hand. Level 3: Pacifist on fighters and Bloodthirsty on non-fighters. Level 4: Tourist, Adventurer, Vengeful and Expeditioner. Level 5: Roomie, Beach Lover and Favorite Dish. At levels 4 and 5, traits that fit the profession stay (the Explorer stays an Adventurer).",
+            "Each new Realm Master bonus can be turned off in the mod settings."
+          ]
+        },
+        {
+          "heading": "🛠️ Quality of life",
+          "items": [
+            "<strong>Happiness for everyone in the room:</strong> every happiness object counts for every settler sleeping in the room, and each different kind adds up (two of the same count once). It can be turned off in the mod settings.",
+            "RPG Skills texts use the game theme's colors and stay readable in any theme.",
+            "Classes show their points with the game's small bars."
+          ]
+        },
+        {
+          "heading": "🤝 Compatibility with Safe Haven QOL",
+          "items": [
+            "With Safe Haven on, the settler features RPG Skills now has stay only in RPG Skills, so nothing counts twice: gear by class, trait grades and colors, the trait job highlight, settlers faster on floors and paths, trinkets for the party and the shop sell limit.",
+            "Safe Haven's Happiness tab and job priority by trait stay on.",
+            "The four squares in the middle of the settlement, shown while the settlement menu is open, are now off by default. They can be turned back on in the mod settings."
+          ]
+        },
+        {
+          "heading": "🐞 Fixes",
+          "items": [
+            "<strong>Crafting Station Range:</strong> the range bought in the Shop no longer goes back to the game's range when the world is closed and opened again. Purchases already lost need to be bought again.",
+            "<strong>Settlement notices:</strong> a banished settler, or one who moved to another settlement, leaves the notices (such as \"Settlers are hungry\"), instead of staying there forever."
+          ]
+        }
+      ],
+      "note": "<strong>Have fun! 🎮</strong>"
+    }
+  },
+  {
     "version": "4.6",
     "tag": "new",
     "tagClass": "major",
