@@ -5,3 +5,4 @@ Thumbs.db
 *.7z
 _*.py
 __pycache__/
+.temp/

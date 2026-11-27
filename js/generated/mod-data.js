@@ -1564,9 +1564,25 @@ window.RPG_MOD = {
     }
    ],
    "desbloqueios": {
+    "1": {
+     "pt": "Colonos 50% mais rápidos em pisos e caminhos, e preferem andar por eles; Estressado e Desajeitado saem dos colonos",
+     "en": "Settlers 50% faster on floors and paths, and prefer walking on them; Stressed and Clumsy leave your settlers"
+    },
+    "2": {
+     "pt": "Os colonos da sua party ganham os bônus dos seus acessórios; Dependente do clima e Ajudante contratado saem",
+     "en": "Settlers in your party get your trinket bonuses; Weatherbound and Hired Hand leave"
+    },
+    "3": {
+     "pt": "Lojas vendem o equipamento da profissão que você já obteve, e com o dobro de estoque; Pacifista e Sanguinário fora do lugar saem",
+     "en": "Shops sell the gear of their profession you already obtained, with double stock; misplaced Pacifist and Bloodthirsty leave"
+    },
+    "4": {
+     "pt": "Turista, Aventureiro, Vingativo e Expedicionário saem dos colonos (fica quem combina com a profissão)",
+     "en": "Tourist, Adventurer, Vengeful and Expeditioner leave your settlers (kept where they fit the profession)"
+    },
     "5": {
-     "pt": "QoL Inigualável, bloqueio de greve, XP de tarefas x3, Aura de Liderança e Administração Eficiente",
-     "en": "Unrivaled QoL, strike block, settlement task XP x3, Leadership Aura, and Efficient Administration"
+     "pt": "Colega de quarto, Amante da Praia e Prato Favorito saem; QoL Inigualável, bloqueio de greve, XP de tarefas x3, Aura de Liderança e Administração Eficiente",
+     "en": "Roomie, Beach Lover and Favorite Dish leave; Unrivaled QoL, strike block, settlement task XP x3, Leadership Aura, and Efficient Administration"
     }
    }
   },

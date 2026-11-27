@@ -3,7 +3,7 @@ r"""Build do site RPG Skills (sem dependências: só Python 3.8+).
     python tools/build.py               gera os dados, atualiza as páginas e confere tudo
     python tools/build.py --conferir    só confere (sai com erro se algo estiver errado)
     python tools/build.py --podar-i18n  também remove do i18n/*.json as chaves sem uso
-    python tools/build.py --mod D:\RPG-Skills   relê classes e passivas do código do mod
+    python tools/build.py --mod D:\RPG-Skills   relê classes, passivas e ícones do mod
 
 Rode depois de mexer em i18n/*.json, release-notes/*.md, tools/site_tools/manifesto.py
 ou nos moldes do menu/rodapé. Sem --mod, usa a pasta ../RPG-Skills se ela existir.
@@ -13,7 +13,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from site_tools import cabecalhos, changelog, conferencias, i18n, mod  # noqa: E402
+from site_tools import cabecalhos, changelog, conferencias, i18n, icones, mod  # noqa: E402
 
 
 def main(args):
@@ -30,6 +30,9 @@ def main(args):
         pasta_mod = args[args.index('--mod') + 1] if '--mod' in args else Path(__file__).resolve().parents[2] / 'RPG-Skills'
         if Path(pasta_mod).is_dir():
             print('mod: %(classes)d classes, %(passivas)d passivas' % mod.gerar(pasta_mod))
+            trocados = icones.gerar(pasta_mod)
+            print('ícones: ' + ('Pillow não instalado, ícones mantidos' if trocados is None
+                                else '%d atualizados' % trocados))
         else:
             print('mod: pasta %s não encontrada, mod-data.js mantido' % pasta_mod)
         info = changelog.gerar()
