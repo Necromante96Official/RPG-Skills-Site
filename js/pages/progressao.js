@@ -36,13 +36,18 @@
     ['fundo', 60, 'Pântano - caverna profunda', 'Swamp - deep cave'],
     ['fundo', 65, 'Deserto - caverna profunda', 'Desert - deep cave'],
     ['fundo', 70, 'Templo', 'Temple'],
+    // Ordem de tiers do Necesse 1.4.0 (XpZoneKind.java): 5 de XP por tier.
     ['inc', 75, 'Incursão: Slime', 'Incursion: Slime'],
-    ['inc', 80, 'Incursão: Cemitério', 'Incursion: Graveyard'],
-    ['inc', 85, 'Incursão: Castelo das Aranhas', 'Incursion: Spider Castle'],
-    ['inc', 90, 'Incursão: Arena Sol e Lua', 'Incursion: Sun & Moon Arena'],
-    ['inc', 95, 'Incursão: Caverna de Cristal', 'Incursion: Crystal Hollow'],
+    ['inc', 75, 'Incursão: Cemitério', 'Incursion: Graveyard'],
+    ['inc', 80, 'Incursão: Castelo das Aranhas', 'Incursion: Spider Castle'],
+    ['inc', 85, 'Incursão: Floresta Corrompida', 'Incursion: Corrupted Forest'],
+    ['inc', 90, 'Incursão: Ferro-velho', 'Incursion: Scrapyard'],
+    ['inc', 95, 'Incursão: Neve Corrompida', 'Incursion: Corrupted Snow'],
+    ['inc', 100, 'Incursão: Arena Sol e Lua', 'Incursion: Sun & Moon Arena'],
     ['inc', 100, 'Incursão: Ruínas da Vila', 'Incursion: Settlement Ruins'],
-    ['inc', 105, 'Incursão: Ferro-velho', 'Incursion: Scrapyard']
+    ['inc', 105, 'Incursão: Pântano Corrompido', 'Incursion: Corrupted Swamp'],
+    ['inc', 110, 'Incursão: Caverna de Cristal', 'Incursion: Crystal Hollow'],
+    ['inc', 115, 'Incursão: Deserto Corrompido', 'Incursion: Corrupted Desert']
   ];
   var TIPOS = {
     sup: ['Superfície', 'Surface'],
@@ -83,7 +88,7 @@
     }).map(function (z) {
       return '<tr><td>' + z[2 + i] + '</td><td><span class="tipo tipo--' + z[0] + '">' + TIPOS[z[0]][i] +
         '</span></td><td class="num">' + z[1] + '</td><td class="barra-col"><span class="barra" style="--p:' +
-        Math.round(z[1] / 105 * 100) + '%"></span></td></tr>';
+        Math.round(z[1] / 115 * 100) + '%"></span></td></tr>';
     }).join('');
   }
 

@@ -1,6 +1,6 @@
 /* ============================================
    RPG SKILLS - Página de classes
-   Grade das 34 classes (dados do mod), filtro por aba, busca e detalhe por nível.
+   Grade das 35 classes (dados do mod), filtro por aba, busca e detalhe por nível.
    ============================================ */
 (function (RPG) {
   'use strict';
@@ -87,6 +87,11 @@
     selo.textContent = RPG.mod.txt(RPG.mod.aba(c.aba));
     document.getElementById('detalhe-nome').textContent = RPG.mod.txt(c.nome);
     document.getElementById('detalhe-desc').textContent = RPG.mod.txt(c.desc);
+    if (c.exclusiva) {
+      document.getElementById('detalhe-desc').insertAdjacentHTML('beforeend', '<span class="detalhe__aviso">' + (en
+        ? 'Does not use your level points: it levels up with your first win over each corrupted boss.'
+        : 'Não usa os pontos do seu nível: sobe com a primeira vitória sobre cada chefe corrompido.') + '</span>');
+    }
 
     var botoes = '';
     for (var i = 1; i <= RPG.mod.MAX_PONTOS; i++) {

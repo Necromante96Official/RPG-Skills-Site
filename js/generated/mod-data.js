@@ -87,7 +87,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_atirador",
@@ -180,7 +181,8 @@ window.RPG_MOD = {
      "pt": "Olho de Águia (destaca inimigos e animais próximos sem iluminar)",
      "en": "Eagle Eye (highlights nearby enemies and animals without lighting)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_magia",
@@ -268,7 +270,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_invocador",
@@ -356,7 +359,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_sanguinario",
@@ -413,7 +417,8 @@ window.RPG_MOD = {
      "pt": "Ataques também aplicam armadura quebrada",
      "en": "Attacks also apply broken armor"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_incendiario",
@@ -465,7 +470,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_venenoso",
@@ -517,7 +523,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_congelante",
@@ -574,7 +581,8 @@ window.RPG_MOD = {
      "pt": "30% de chance de congelar por 15s",
      "en": "30% chance to freeze for 15s"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_do_pesadelo",
@@ -631,7 +639,8 @@ window.RPG_MOD = {
      "pt": "5% de chance de hitkill",
      "en": "5% hitkill chance"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_sangrento",
@@ -695,7 +704,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_resistencia",
@@ -747,7 +757,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_resistencia_elemental",
@@ -808,7 +819,8 @@ window.RPG_MOD = {
      "pt": "Remove e bloqueia debuffs no jogador",
      "en": "Removes and blocks debuffs on the player"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_colossal",
@@ -836,7 +848,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_vitalidade",
@@ -893,7 +906,8 @@ window.RPG_MOD = {
      "pt": "Bênção Vital",
      "en": "Vital Blessing"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_defesa",
@@ -933,7 +947,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_resiliente",
@@ -944,8 +959,8 @@ window.RPG_MOD = {
     "en": "Resilience Master"
    },
    "desc": {
-    "pt": "Aumenta resiliência máxima, ganho de resiliência e velocidade de recarga da resiliência.",
-    "en": "Increases max resilience, resilience gain, and resilience recharge speed."
+    "pt": "Aumenta resiliência máxima, ganho de resiliência e velocidade de recarga da resiliência. Também resiste aos Orbes de Sucção e às Ilusões do Vazio das incursões.",
+    "en": "Increases max resilience, resilience gain, and resilience recharge speed. Also resists Siphon Orbs and Void Delusions in incursions."
    },
    "bonus": [
     {
@@ -983,9 +998,22 @@ window.RPG_MOD = {
       "pt": "%",
       "en": "%"
      }
+    },
+    {
+     "id": "survival_corruption_resistance",
+     "nome": {
+      "pt": "Resistência à corrupção",
+      "en": "Corruption resistance"
+     },
+     "porPonto": 8,
+     "sufixo": {
+      "pt": "%",
+      "en": "%"
+     }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_velocidade",
@@ -1037,7 +1065,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_do_dash",
@@ -1077,7 +1106,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_reducao",
@@ -1129,7 +1159,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_das_cavernas",
@@ -1140,8 +1171,8 @@ window.RPG_MOD = {
     "en": "Cavern Master"
    },
    "desc": {
-    "pt": "Melhora mineração, alcance de mineração e visão de cavernas. No nível 5 libera a compra do Minerador Explosivo na Loja.",
-    "en": "Improves mining, mining range, and cave vision. Level 5 unlocks Explosive Miner purchase in the Shop."
+    "pt": "Melhora mineração, alcance de mineração e visão de cavernas. No nível 5 libera a compra do Minerador Explosivo na Loja. Também resiste aos Orbes de Sucção e às Ilusões do Vazio das incursões.",
+    "en": "Improves mining, mining range, and cave vision. Level 5 unlocks Explosive Miner purchase in the Shop. Also resists Siphon Orbs and Void Delusions in incursions."
    },
    "bonus": [
     {
@@ -1196,6 +1227,18 @@ window.RPG_MOD = {
        "en": "Active"
       }
      ]
+    },
+    {
+     "id": "survival_corruption_resistance",
+     "nome": {
+      "pt": "Resistência à corrupção",
+      "en": "Corruption resistance"
+     },
+     "porPonto": 4,
+     "sufixo": {
+      "pt": "%",
+      "en": "%"
+     }
     }
    ],
    "desbloqueios": {
@@ -1207,7 +1250,8 @@ window.RPG_MOD = {
      "pt": "Desbloqueio na Loja: compra do Minerador Explosivo (exige nível 5)",
      "en": "Shop unlock: Explosive Miner purchase (requires level 5)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_construcao",
@@ -1271,7 +1315,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_arcano",
@@ -1340,7 +1385,8 @@ window.RPG_MOD = {
      "pt": "Escriba Imortal (pergaminhos de encantamento não são consumidos)",
      "en": "Immortal Scribe (enchant scrolls are not consumed)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_riqueza",
@@ -1392,7 +1438,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_do_loot",
@@ -1466,7 +1513,8 @@ window.RPG_MOD = {
      "pt": "Artesão Econômico (50% de chance de não gastar os ingredientes ao criar)",
      "en": "Thrifty Artisan (50% chance to not use up the ingredients when crafting)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_das_reliquias",
@@ -1506,7 +1554,8 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_dos_reinos",
@@ -1569,7 +1618,7 @@ window.RPG_MOD = {
      "en": "Settlers 50% faster on floors and paths, and prefer walking on them; Stressed and Clumsy leave your settlers"
     },
     "2": {
-     "pt": "Os colonos da sua party ganham os bônus dos seus acessórios; Dependente do clima e Ajudante contratado saem",
+     "pt": "Os colonos do seu grupo de aventura ganham os bônus dos seus acessórios; Dependente do clima e Ajudante contratado saem",
      "en": "Settlers in your party get your trinket bonuses; Weatherbound and Hired Hand leave"
     },
     "3": {
@@ -1584,7 +1633,8 @@ window.RPG_MOD = {
      "pt": "Colega de quarto, Amante da Praia e Prato Favorito saem; QoL Inigualável, bloqueio de greve, XP de tarefas x3, Aura de Liderança e Administração Eficiente",
      "en": "Roomie, Beach Lover and Favorite Dish leave; Unrivaled QoL, strike block, settlement task XP x3, Leadership Aura, and Efficient Administration"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_dos_mares",
@@ -1641,7 +1691,8 @@ window.RPG_MOD = {
      "pt": "Reflexo do Pescador (captura e nova lançada automáticas)",
      "en": "Angler's Reflex (auto catch and recast)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_gourmet",
@@ -1691,7 +1742,8 @@ window.RPG_MOD = {
      "pt": "Barriga Sempre Cheia (come automaticamente abaixo de 95% de fome)",
      "en": "Always Full (auto-eats below 95% hunger)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_alquimia",
@@ -1741,7 +1793,8 @@ window.RPG_MOD = {
      "pt": "Auto Poção (em até 50% de vida, usa poções até encher)",
      "en": "Auto Potion (at or below 50% HP, uses potions until full)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_do_rancho",
@@ -1791,7 +1844,8 @@ window.RPG_MOD = {
      "pt": "Animais de rancho mortos na zona de criação dropam 5x mais itens",
      "en": "Ranch animals killed in the breeding zone drop 5x more items"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_das_maquinas",
@@ -1865,7 +1919,8 @@ window.RPG_MOD = {
      ]
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_da_natureza",
@@ -1910,7 +1965,8 @@ window.RPG_MOD = {
      ]
     }
    ],
-   "desbloqueios": {}
+   "desbloqueios": {},
+   "exclusiva": false
   },
   {
    "id": "mestre_das_armadilhas",
@@ -1960,7 +2016,8 @@ window.RPG_MOD = {
      "pt": "Armadilhas em assentamentos aplicam sangramento (Engenharia de Defesa)",
      "en": "Settlement traps apply bleed (Defense Engineering)"
     }
-   }
+   },
+   "exclusiva": false
   },
   {
    "id": "mestre_da_necromancia",
@@ -2026,7 +2083,59 @@ window.RPG_MOD = {
      "pt": "Exército dos Mortos (50% de chance de levantar um inimigo abatido por 1 minuto, até 3) e Ascensão (+25% de dano para lacaios com Maestria)",
      "en": "Army of the Dead (50% chance to raise a fallen enemy for 1 minute, up to 3) and Ascension (+25% damage for minions with Mastery)"
     }
-   }
+   },
+   "exclusiva": false
+  },
+  {
+   "id": "mestre_corrompido",
+   "aba": "utilidade",
+   "ordem": 34,
+   "nome": {
+    "pt": "Mestre Corrompido",
+    "en": "Corrupted Master"
+   },
+   "desc": {
+    "pt": "Seus pontos vêm só dos chefes corrompidos das incursões: a primeira vitória sobre cada um sobe a classe um nível (são 5 chefes). Cada nível dá +5% de todo XP, e o nível 5 chega a +30%.",
+    "en": "Its points come only from the corrupted incursion bosses: your first win over each one raises the class one level (there are 5 bosses). Each level gives +5% to all XP, and level 5 reaches +30%."
+   },
+   "bonus": [
+    {
+     "id": "bonus_xp_gain",
+     "nome": {
+      "pt": "XP ganho",
+      "en": "XP gained"
+     },
+     "faixas": [
+      {
+       "pt": "+5%",
+       "en": "+5%"
+      },
+      {
+       "pt": "+10%",
+       "en": "+10%"
+      },
+      {
+       "pt": "+15%",
+       "en": "+15%"
+      },
+      {
+       "pt": "+20%",
+       "en": "+20%"
+      },
+      {
+       "pt": "+30%",
+       "en": "+30%"
+      }
+     ]
+    }
+   ],
+   "desbloqueios": {
+    "5": {
+     "pt": "Mais +10% de todo XP (total de +30%)",
+     "en": "Another +10% to all XP (+30% in total)"
+    }
+   },
+   "exclusiva": true
   }
  ],
  "passivas": [
@@ -2112,8 +2221,8 @@ window.RPG_MOD = {
     "en": "Vital Blessing"
    },
    "desc": {
-    "pt": "Passiva exclusiva da classe Mestre da Vitalidade: no nível 1, enquanto um efeito de poção de vida estiver ativo, concede cura extra por segundo que escala com os pontos de Vitalidade.",
-    "en": "Exclusive passive of the Vitality Master class: at level 1, while a health potion effect is active, grants extra healing per second that scales with Vitality Master points."
+    "pt": "Passiva exclusiva da classe Mestre da Vitalidade: no nível 1, enquanto um efeito de poção de vida estiver ativo, concede cura extra por segundo que escala com os pontos de Vitalidade. Com o amuleto da Essência da Morte, cada essência gasta num glifo cura 1,5% da vida máxima por ponto de Vitalidade.",
+    "en": "Exclusive passive of the Vitality Master class: at level 1, while a health potion effect is active, grants extra healing per second that scales with Vitality Master points. With the Essence of Death trinket, each essence spent on a glyph heals 1.5% of max health per Vitality point."
    },
    "como": {
     "pt": "Desbloqueada naturalmente no nível 1 da classe Mestre da Vitalidade.",

@@ -137,3 +137,6 @@
   .detalhe__caixa { padding: 22px 18px; }
   .detalhe__cab .icone-classe--g { width: 72px; height: 72px; }
 }
+
+/* Classe de pontos exclusivos (Mestre Corrompido) */
+.detalhe__aviso { display: block; margin-top: 10px; padding: 8px 12px; border-radius: var(--raio-p); border: 1px solid rgba(157, 107, 255, .45); background: rgba(157, 107, 255, .1); color: var(--roxo-2); font-size: .9rem; }
