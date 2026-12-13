@@ -1,6 +1,247 @@
 /* Gerado por tools/build.py a partir de release-notes/*.md. Não edite à mão. */
 window.RPG_CHANGELOG = [
  {
+  "version": "5.2",
+  "tag": "new",
+  "tagClass": "major",
+  "tagKey": "changelog.tag.new",
+  "total": 22,
+  "pt": {
+   "title": "🤝 Atualização 5.2 - RPG Skills 🤝",
+   "intro": "O novo Compêndio, cerca de 100 receitas novas sem nenhuma repetida e compatibilidade com a nova versão do Safe Haven QOL. Seu progresso continua igual: classes, nível, XP e compras ficam.",
+   "sections": [
+    {
+     "heading": "Novidades",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Compêndio:",
+       "text": "nova aba no painel do RPG Skills com tudo do jogo num lugar só: itens, receitas, criaturas e biomas. Ele sabe o que você tem: as receitas ficam verdes quando dá para fazer, amarelas quando falta pouco, e mostram quantas você consegue fazer com o que está na mochila e nos baús por perto. A busca entende acento e atalhos como <em>usa:ferro</em>, <em>estação:bigorna</em>, <em>bioma:neve</em> e <em>dano>50</em>. Cada item mostra como fazer, onde é usado, quem solta (com a chance), onde aparece, as classes que ajudam e a comparação com a arma na sua mão. Cada criatura mostra o saque com a chance, quantas você já derrotou e onde vive. Tem favoritos, voltar e avançar, e uma lista de compras que abre a receita até o material básico e diz exatamente o que falta."
+      },
+      {
+       "label": "Acompanhar um item:",
+       "text": "no Compêndio, marque um item para acompanhar e escolha quantos quer fazer. Um quadro pequeno no canto da tela mostra cada material com o quanto você tem e o quanto precisa, e avisa quando está tudo pronto para fabricar."
+      },
+      {
+       "label": "Botão nas estações:",
+       "text": "a janela de fabricação ganhou um botão <strong>?</strong> que abre o Compêndio já nas receitas daquela estação."
+      },
+      {
+       "label": "Opções do Compêndio:",
+       "text": "no menu do mod dá para desligar o Compêndio, as chances de saque, o quadro do item acompanhado e a contagem dos baús por perto. Quem preferir descobrir sozinho pode ligar o modo sem spoiler, que esconde criaturas ainda não derrotadas e biomas ainda não descobertos. Também dá para escolher uma tecla para abrir o Compêndio nos controles do jogo (vem sem tecla)."
+      },
+      {
+       "label": "Receitas extras:",
+       "text": "cerca de 100 receitas novas para itens que o jogo não deixa fabricar: armadilhas de todos os tipos de pedra, pinturas, acessórios (como o Cinto Brilhante e o Coração Mecânico), armas (pistola, katana, escopeta e outras), o quadro de missões, o baú de envios, o pergaminho de retorno, a corda e mais. Cada receita só entra se aquele item ainda não tiver nenhuma, então nada aparece repetido. Com o Safe Haven QOL, as armadilhas, as estátuas e as bombas ficam com a receita dele."
+      },
+      {
+       "label": "Estátuas recolhíveis:",
+       "text": "as estátuas de Hugin e do Núcleo agora podem ser quebradas com picareta e levadas para outro lugar."
+      },
+      {
+       "label": "Seta nos lacaios:",
+       "text": "no lugar da luz embaixo dos lacaios da Necromancia, agora eles têm uma setinha animada em cima da cabeça, que brilha no escuro e ilumina em volta como o fogo-fátuo. A cor diz o tipo: branca nos comuns, roxa nos elites, laranja nos chefes e verde nos servos temporários do Exército dos Mortos."
+      },
+      {
+       "label": "Ícones novos e animados:",
+       "text": "os ícones das classes, da Loja, dos filtros e dos botões do baú foram refeitos do zero, agora com volume, brilho de metal e de pedra preciosa, e ganharam vida: o coração pulsa, o fogo dança, as engrenagens giram, a bandeira tremula e faíscas acendem neles. A setinha dos lacaios também foi refeita."
+      },
+      {
+       "label": "Opções do mod com cara nova:",
+       "text": "a janela de opções aberta pelo menu inicial ficou com o mesmo visual do painel do RPG Skills: barra lateral com o ícone de cada aba, título grande da aba aberta e cada opção na sua própria linha. Ela segue o tema de interface que você escolheu no jogo."
+      },
+      {
+       "label": "Golpe de Ouro no boneco de treino:",
+       "text": "nova opção na seção Amuletos e Loot das opções do mod. Vem ligada, como sempre foi. Quem não quiser ouro sem fim batendo no boneco de treino pode desligar."
+      },
+      {
+       "label": "Sons da Necromancia:",
+       "text": "nova opção no menu do mod para desligar os sons de invocar, guardar e subir de nível dos lacaios. Vale só no seu jogo, e os efeitos visuais continuam."
+      },
+      {
+       "label": "Pode desligar:",
+       "text": "as receitas extras têm uma opção no menu do mod. Ela vale ao reiniciar o jogo e precisa estar igual no servidor e nos jogadores."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Compatibilidade",
+     "icon": "🤝",
+     "items": [
+      {
+       "label": "Pronto para o Safe Haven QOL 5.1:",
+       "text": "os dois mods continuam funcionando juntos com todas as novidades da nova versão do Safe Haven QOL."
+      },
+      {
+       "label": "Páginas de inventário:",
+       "text": "as páginas extras de inventário do Safe Haven QOL ficam desligadas pela opção que equilibra os dois mods, porque no RPG Skills o espaço extra do inventário vem da Loja. Nada do que você já guardou nelas se perde: os itens continuam lá e voltam se a opção for desligada nas configurações do RPG Skills."
+      }
+     ],
+     "cat": "compat"
+    },
+    {
+     "heading": "Correções",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Trocar de personagem não apaga mais o progresso:",
+       "text": "entrar no mesmo mundo com outro personagem e depois voltar fazia o primeiro perder nível, classes, espaços de acessório e as vitórias da Necromancia. Agora cada personagem guarda o próprio progresso no mundo, e voltar com qualquer um deles traz tudo de volta."
+      },
+      {
+       "label": "Protetor Maligno como lacaio de dia:",
+       "text": "invocado durante o dia, ele fugia na hora e voltava a ser invocado sem parar. Agora ele fica com você a qualquer hora, e outros chefes não somem mais sozinhos logo depois de invocados."
+      },
+      {
+       "label": "Lacaios da Necromancia mais silenciosos:",
+       "text": "quando um lacaio ficava para trás, ele voltava para perto de você com o som de quebrar e o de invocar, e isso se repetia a cada poucos segundos. Agora ele volta em silêncio e só depois de ficar preso por mais tempo."
+      },
+      {
+       "label": "Mestre Gourmet nas bebidas:",
+       "text": "com as bebidas separadas da comida do Safe Haven QOL, o efeito das bebidas não ganhava a duração extra do Mestre Gourmet. Agora ganha, igual à comida."
+      },
+      {
+       "label": "Mundo novo mais leve:",
+       "text": "o nascimento limpo pesava mais do que devia enquanto o jogo montava o terreno em volta de onde você nasce. Agora ele só faz conta na beirada da área, e o resto do mundo passa direto. O XP ganho também atualiza a tela com menos frequência enquanto você mata ou coleta em sequência, sem mudar quanto você ganha."
+      },
+      {
+       "label": "Fim do travamento das nuvens da névoa de guerra:",
+       "text": "as nuvens da névoa, novidade do Necesse 1.4.0, eram refeitas inteiras a cada quadro e faziam a tela engasgar várias vezes por segundo, mesmo sem nenhum mod. O RPG Skills agora desliga essas nuvens; o mapa e a exploração continuam iguais. Quem quiser as nuvens de volta pode religá-las nas opções do mod, e elas voltam mais leves: só o que mudou é atualizado."
+      },
+      {
+       "label": "Quadro de objetivos da história:",
+       "text": "com o Safe Haven QOL, o quadro de objetivos volta a ser o do jogo, sem o botão e o fundo extras."
+      },
+      {
+       "label": "Nomes que faltavam no jogo:",
+       "text": "cerca de 50 nomes de itens, criaturas, efeitos e biomas que o Necesse deixa sem texto agora aparecem em português. Quando o próprio jogo trouxer a tradução, a dele passa a valer. Os efeitos do RPG Skills que apareciam sem nome também ganharam nome, em todos os idiomas do mod."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Bom jogo! 🎮",
+   "short": ""
+  },
+  "en": {
+   "title": "🤝 Update 5.2 - RPG Skills 🤝",
+   "intro": "The new Compendium, about 100 new recipes with no duplicates and compatibility with the new version of Safe Haven QOL. Your progress stays the same: classes, level, XP and purchases are kept.",
+   "sections": [
+    {
+     "heading": "New",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Compendium:",
+       "text": "a new tab in the RPG Skills panel with the whole game in one place: items, recipes, creatures and biomes. It knows what you have: recipes turn green when you can make them, yellow when you are close, and show how many you can make with what is in your backpack and nearby chests. Search ignores accents and understands shortcuts like <em>uses:iron</em>, <em>station:anvil</em>, <em>biome:snow</em> and <em>damage>50</em>. Each item shows how to make it, what it is used in, who drops it (with the chance), where it shows up, the classes that help and a comparison with the weapon in your hand. Each creature shows its loot with the chance, how many you have defeated and where it lives. There are favorites, back and forward, and a shopping list that breaks the recipe down to basic materials and tells you exactly what is missing."
+      },
+      {
+       "label": "Track an item:",
+       "text": "in the Compendium, mark an item to track and pick how many you want to make. A small box on the side of the screen shows each material with how much you have and how much you need, and lets you know when everything is ready to craft."
+      },
+      {
+       "label": "Button on crafting stations:",
+       "text": "the crafting window has a new <strong>?</strong> button that opens the Compendium on that station's recipes."
+      },
+      {
+       "label": "Compendium options:",
+       "text": "in the mod menu you can turn off the Compendium, the drop chances, the tracked item box and nearby chest counting. If you prefer to find things out yourself, turn on spoiler-free mode, which hides creatures you have not defeated and biomes you have not discovered yet. You can also pick a key to open the Compendium in the game controls (no key by default)."
+      },
+      {
+       "label": "Minion arrow:",
+       "text": "instead of the light under your Necromancy minions, they now have a small animated arrow above their head that glows in the dark and lights up the area like a will-o'-wisp. The color shows the type: white for common, purple for elites, orange for bosses and green for the temporary Army of the Dead servants."
+      },
+      {
+       "label": "New animated icons:",
+       "text": "the class, Shop, chest filter and chest button icons were remade from scratch, now with depth and metal and gem shine, and they come alive: the heart beats, the fire dances, the gears spin, the flag waves and sparkles light up on them. The minion arrow was remade too."
+      },
+      {
+       "label": "Mod options with a new look:",
+       "text": "the options window opened from the main menu now looks like the RPG Skills panel: a side bar with an icon for each tab, a big title for the open tab and each option on its own row. It follows the interface theme you picked in the game."
+      },
+      {
+       "label": "Gold Strike on the training dummy:",
+       "text": "new option in the Trinkets & Loot section of the mod options. On by default, as it always was. Turn it off if you do not want endless gold from hitting the training dummy."
+      },
+      {
+       "label": "Necromancy sounds:",
+       "text": "new option in the mod menu to turn off the summon, dismiss and level-up sounds of your minions. It only affects your game, and the visual effects stay."
+      },
+      {
+       "label": "Extra recipes:",
+       "text": "about 100 new recipes for items the game doesn't let you craft: traps for every stone type, paintings, trinkets (like the Shine Belt and the Clockwork Heart), weapons (handgun, katana, shotgun and more), the mission board, the shipping chest, the recall scroll, rope and more. A recipe is only added if that item has none yet, so nothing shows up twice. With Safe Haven QOL, traps, statues and bombs keep its recipes."
+      },
+      {
+       "label": "Movable statues:",
+       "text": "the Hugin and Core statues can now be broken with a pickaxe and moved elsewhere."
+      },
+      {
+       "label": "Can be turned off:",
+       "text": "the extra recipes have an option in the mod menu. It applies when you restart the game and must match on the server and the players."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Compatibility",
+     "icon": "🤝",
+     "items": [
+      {
+       "label": "Ready for Safe Haven QOL 5.1:",
+       "text": "both mods keep working together with everything new in the latest Safe Haven QOL."
+      },
+      {
+       "label": "Inventory pages:",
+       "text": "Safe Haven QOL's extra inventory pages stay off through the option that balances the two mods, because in RPG Skills extra inventory space comes from the Shop. Nothing you already stored there is lost: the items stay there and come back if that option is turned off in the RPG Skills settings."
+      }
+     ],
+     "cat": "compat"
+    },
+    {
+     "heading": "Fixes",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Switching characters no longer wipes progress:",
+       "text": "joining the same world with another character and then coming back made the first one lose level, classes, trinket slots and Necromancy victories. Now each character keeps its own progress in the world, and coming back with any of them brings everything back."
+      },
+      {
+       "label": "Evil's Protector minion during the day:",
+       "text": "summoned in daylight, it fled right away and kept being summoned again. It now stays with you at any time, and other bosses no longer vanish on their own right after being summoned."
+      },
+      {
+       "label": "Quieter Necromancy minions:",
+       "text": "when a minion fell behind, it came back to you with the shatter and summon sounds, over and over every few seconds. Now it comes back silently, and only after being stuck for longer."
+      },
+      {
+       "label": "Gourmet Master on drinks:",
+       "text": "with Safe Haven QOL's drinks separate from food, the drink effect did not get Gourmet Master's extra duration. Now it does, just like food."
+      },
+      {
+       "label": "Lighter new worlds:",
+       "text": "the clean spawn area cost more than it should while the game built the land around where you start. Now it only does its math at the edge of the area, and the rest of the world goes straight through. Gained XP also refreshes the screen less often while you kill or gather in a row, without changing how much you get."
+      },
+      {
+       "label": "No more fog of war cloud stutter:",
+       "text": "the fog clouds, new in Necesse 1.4.0, were rebuilt from scratch every frame and made the screen stutter several times per second, even with no mods. RPG Skills now turns these clouds off; the map and exploring stay the same. If you want the clouds back you can turn them on in the mod options, and they come back lighter: only what changed is updated."
+      },
+      {
+       "label": "Story objectives panel:",
+       "text": "with Safe Haven QOL, the objectives panel is back to the game's own, without the extra button and background."
+      },
+      {
+       "label": "Missing game names:",
+       "text": "about 50 item, creature, effect and biome names that Necesse leaves without text now show up in Brazilian Portuguese. Once the game itself adds the translation, the game's text takes over. RPG Skills effects that showed up without a name now have one too, in every language the mod supports."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Have fun! 🎮",
+   "short": ""
+  }
+ },
+ {
   "version": "5.1",
   "tag": "new",
   "tagClass": "major",
