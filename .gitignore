@@ -10,3 +10,4 @@ __pycache__/
 # Ferramentas locais (ficam fora do GitHub)
 tools/
 AtualizarSite.bat
+.claude/
