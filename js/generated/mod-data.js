@@ -180,6 +180,10 @@ window.RPG_MOD = {
     "1": {
      "pt": "Olho de Águia (destaca inimigos e animais próximos sem iluminar)",
      "en": "Eagle Eye (highlights nearby enemies and animals without lighting)"
+    },
+    "3": {
+     "pt": "Armas de fogo causam mais dano",
+     "en": "Guns deal more damage"
     }
    },
    "exclusiva": false
@@ -905,6 +909,10 @@ window.RPG_MOD = {
     "1": {
      "pt": "Bênção Vital",
      "en": "Vital Blessing"
+    },
+    "5": {
+     "pt": "Renascer com a vida cheia e poder voltar onde caiu",
+     "en": "Respawn with full health and the choice to return where you fell"
     }
    },
    "exclusiva": false
@@ -1243,8 +1251,12 @@ window.RPG_MOD = {
    ],
    "desbloqueios": {
     "1": {
-     "pt": "Ruína da Escuridão e Minerador de Veios",
-     "en": "Ruin of Darkness and Vein Miner"
+     "pt": "Ruína da Escuridão e Minerador de Veios (veio de até 8 blocos, que cresce a cada nível até 32). A luz dos acessórios cresce a cada nível",
+     "en": "Ruin of Darkness and Vein Miner (veins of up to 8 blocks, growing each level up to 32). Trinket light grows with each level"
+    },
+    "3": {
+     "pt": "Cavelings que carregam minério brilham",
+     "en": "Cavelings carrying ore glow"
     },
     "5": {
      "pt": "Desbloqueio na Loja: compra do Minerador Explosivo (exige nível 5)",
@@ -1384,6 +1396,18 @@ window.RPG_MOD = {
     "1": {
      "pt": "Escriba Imortal (pergaminhos de encantamento não são consumidos)",
      "en": "Immortal Scribe (enchant scrolls are not consumed)"
+    },
+    "3": {
+     "pt": "Escolher o encantamento no Mago, pelo preço cheio",
+     "en": "Choose the enchantment at the Mage, at full price"
+    },
+    "4": {
+     "pt": "Escolher o encantamento no Mago custa a metade",
+     "en": "Choosing the enchantment at the Mage costs half"
+    },
+    "5": {
+     "pt": "Escolher o encantamento no Mago fica de graça",
+     "en": "Choosing the enchantment at the Mage is free"
     }
    },
    "exclusiva": false
@@ -1438,7 +1462,12 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {},
+   "desbloqueios": {
+    "1": {
+     "pt": "Banco da Riqueza na Loja: suas moedas guardadas rendem juros todo dia.",
+     "en": "Wealth Bank in the Shop: your stored coins earn interest every day."
+    }
+   },
    "exclusiva": false
   },
   {
@@ -1554,7 +1583,12 @@ window.RPG_MOD = {
      }
     }
    ],
-   "desbloqueios": {},
+   "desbloqueios": {
+    "5": {
+     "pt": "Dois acessórios iguais funcionam juntos; o segundo dá 50% dos números",
+     "en": "Two of the same trinket work together; the second gives 50% of its numbers"
+    }
+   },
    "exclusiva": false
   },
   {
@@ -1614,16 +1648,16 @@ window.RPG_MOD = {
    ],
    "desbloqueios": {
     "1": {
-     "pt": "Colonos 50% mais rápidos em pisos e caminhos, e preferem andar por eles; Estressado e Desajeitado saem dos colonos",
-     "en": "Settlers 50% faster on floors and paths, and prefer walking on them; Stressed and Clumsy leave your settlers"
+     "pt": "Colonos 50% mais rápidos em pisos e caminhos (até 100% no nível 5), e preferem andar por eles; Estressado e Desajeitado saem dos colonos",
+     "en": "Settlers 50% faster on floors and paths (up to 100% at level 5), and prefer walking on them; Stressed and Clumsy leave your settlers"
     },
     "2": {
      "pt": "Os colonos do seu grupo de aventura ganham os bônus dos seus acessórios; Dependente do clima e Ajudante contratado saem",
      "en": "Settlers in your party get your trinket bonuses; Weatherbound and Hired Hand leave"
     },
     "3": {
-     "pt": "Lojas vendem o equipamento da profissão que você já obteve, e com o dobro de estoque; Pacifista e Sanguinário fora do lugar saem",
-     "en": "Shops sell the gear of their profession you already obtained, with double stock; misplaced Pacifist and Bloodthirsty leave"
+     "pt": "Lojas vendem o equipamento da profissão que você já obteve, e com 1,5 vez o estoque (2 vezes no nível 4 e 3 no 5); Pacifista e Sanguinário fora do lugar saem",
+     "en": "Shops sell the gear of their profession you already obtained, with 1.5x stock (2x at level 4, 3x at 5); misplaced Pacifist and Bloodthirsty leave"
     },
     "4": {
      "pt": "Turista, Aventureiro, Vingativo e Expedicionário saem dos colonos (fica quem combina com a profissão)",
@@ -1840,9 +1874,13 @@ window.RPG_MOD = {
     }
    ],
    "desbloqueios": {
+    "4": {
+     "pt": "Seu bicho de estimação busca os itens do chão para você",
+     "en": "Your pet fetches items from the ground for you"
+    },
     "5": {
-     "pt": "Animais de rancho mortos na zona de criação dropam 5x mais itens",
-     "en": "Ranch animals killed in the breeding zone drop 5x more items"
+     "pt": "Animais de rancho mortos na zona de criação dropam 5x mais itens; dá para montar o thrumbo",
+     "en": "Ranch animals killed in the breeding zone drop 5x more items; you can ride the thrumbo"
     }
    },
    "exclusiva": false
@@ -1856,8 +1894,8 @@ window.RPG_MOD = {
     "en": "Machine Master"
    },
    "desc": {
-    "pt": "Define tempos por nível: fornalha 6s/5s/4s/3s/2s, prensa 45s/35s/20s/10s/2s, composteira 30s/20s/10s/5s/2s, moinho 10s/8s/6s/4s/2s e incinerador mais rápido. Com a classe ativa, o incinerador queima um pack inteiro por ciclo. Tronco na fornalha dura 80s/120s/240s/360s/600s.",
-    "en": "Sets times by level: furnace 6s/5s/4s/3s/2s, press 45s/35s/20s/10s/2s, compost bin 30s/20s/10s/5s/2s, mill 10s/8s/6s/4s/2s, and a faster incinerator. With the class active, the incinerator burns one full pack per cycle. Log in furnace lasts 80s/120s/240s/360s/600s."
+    "pt": "Define tempos por nível: fornalha 6s/5s/4s/3s/2s, prensa 45s/35s/20s/10s/2s, composteira 30s/20s/10s/5s/2s, moinho 10s/8s/6s/4s/2s e incinerador mais rápido. Com a classe ativa, o incinerador queima um pack inteiro por ciclo. Tronco na fornalha dura 80s/120s/240s/360s/600s. O combustível também dura mais nas outras máquinas que queimam algo. Fora de um assentamento, vale o maior nível entre os jogadores perto da máquina.",
+    "en": "Sets times by level: furnace 6s/5s/4s/3s/2s, press 45s/35s/20s/10s/2s, compost bin 30s/20s/10s/5s/2s, mill 10s/8s/6s/4s/2s, and a faster incinerator. With the class active, the incinerator burns one full pack per cycle. Log in furnace lasts 80s/120s/240s/360s/600s. Fuel also lasts longer in the other machines that burn something. Outside a settlement, the highest level among players near the machine counts."
    },
    "bonus": [
     {
@@ -2136,6 +2174,73 @@ window.RPG_MOD = {
     }
    },
    "exclusiva": true
+  },
+  {
+   "id": "mestre_das_legioes",
+   "aba": "necromancia",
+   "ordem": 35,
+   "nome": {
+    "pt": "Mestre das Legiões",
+    "en": "Legion Master"
+   },
+   "desc": {
+    "pt": "Transforma os lacaios do jogo numa Legião permanente. Ponha o item que invoca e os materiais dele num Altar da Legião, no bioma do lacaio, e aperte E para começar o ritual. Os lacaios sobem até o nível 100 lutando e podem receber Maestria.",
+    "en": "Turn the game's minions into a permanent Legion. Put the summoning item and its materials in a Legion Altar, in the minion's biome, and press E to start the ritual. Minions level up to 100 by fighting and can receive Mastery."
+   },
+   "bonus": [
+    {
+     "id": "passive_legion_mastery",
+     "nome": {
+      "pt": "Maestria da Legião",
+      "en": "Legion mastery"
+     },
+     "faixas": [
+      {
+       "pt": "2 vagas na Legião, até 5 do mesmo tipo",
+       "en": "2 Legion slots, up to 5 of each kind"
+      },
+      {
+       "pt": "4 vagas na Legião, até 5 do mesmo tipo",
+       "en": "4 Legion slots, up to 5 of each kind"
+      },
+      {
+       "pt": "6 vagas na Legião, até 5 do mesmo tipo",
+       "en": "6 Legion slots, up to 5 of each kind"
+      },
+      {
+       "pt": "8 vagas na Legião, até 5 do mesmo tipo",
+       "en": "8 Legion slots, up to 5 of each kind"
+      },
+      {
+       "pt": "10 vagas na Legião, até 5 do mesmo tipo",
+       "en": "10 Legion slots, up to 5 of each kind"
+      }
+     ]
+    }
+   ],
+   "desbloqueios": {
+    "1": {
+     "pt": "2 vagas na Legião (até 5 do mesmo tipo)",
+     "en": "2 Legion slots (up to 5 of each kind)"
+    },
+    "2": {
+     "pt": "4 vagas na Legião",
+     "en": "4 Legion slots"
+    },
+    "3": {
+     "pt": "6 vagas na Legião",
+     "en": "6 Legion slots"
+    },
+    "4": {
+     "pt": "8 vagas na Legião",
+     "en": "8 Legion slots"
+    },
+    "5": {
+     "pt": "10 vagas na Legião",
+     "en": "10 Legion slots"
+    }
+   },
+   "exclusiva": false
   }
  ],
  "passivas": [

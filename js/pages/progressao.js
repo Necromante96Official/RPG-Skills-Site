@@ -7,7 +7,7 @@
 
   var XP_BASE = 10000;
   var XP_POR_NIVEL = 10000;
-  var NIVEL_MAX = 170;
+  var NIVEL_MAX = 175;
 
   // Copiado de XpZoneKind.java (mod 4.1). tipo: sup | cav | fundo | mini | inc
   var ZONAS = [
@@ -107,7 +107,7 @@
       ctx.beginPath(); ctx.moveTo(m, y); ctx.lineTo(w - 10, y); ctx.stroke();
       ctx.fillText(f === 0 ? '0' : (max * f / 1e6).toFixed(1).replace('.', en() ? '.' : ',') + 'M', 0, y + 4);
     });
-    [1, 50, 100, 170].forEach(function (n) {
+    [1, 50, 100, 175].forEach(function (n) {
       ctx.fillText(String(n), m + (n - 1) / (NIVEL_MAX - 1) * (w - m - 10) - 6, h - 10);
     });
     var grad = ctx.createLinearGradient(m, 0, w, 0);

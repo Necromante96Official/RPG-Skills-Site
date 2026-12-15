@@ -1,6 +1,751 @@
 /* Gerado por tools/build.py a partir de release-notes/*.md. Não edite à mão. */
 window.RPG_CHANGELOG = [
  {
+  "version": "5.5",
+  "tag": "new",
+  "tagClass": "major",
+  "tagKey": "changelog.tag.new",
+  "total": 43,
+  "pt": {
+   "title": "🧭 Atualização 5.5 - RPG Skills 🧭",
+   "intro": "Os recursos que o RPG Skills já tinha ficaram mais inteligentes e mais justos. Seu progresso continua igual: classes, nível, XP e compras ficam.",
+   "sections": [
+    {
+     "heading": "Novidades",
+     "icon": "🆕",
+     "items": [
+      {
+       "label": "Falta no assentamento:",
+       "text": "a Visão geral da Janela Reino junta o que os colonos pedem e ainda falta, com o nome de quem espera."
+      },
+      {
+       "label": "Troca de traço:",
+       "text": "na nova aba Traços do colono, pague moedas, receba 3 traços sorteados e escolha um. Cada nível do Mestre dos Reinos dá 10% de desconto, até 50%. Você também pode proteger traços, para que a limpeza automática nunca os tire."
+      },
+      {
+       "label": "Banco da Riqueza:",
+       "text": "com o Mestre da Riqueza, guarde moedas na Loja e receba juros todo dia: 0,5% no nível 1, até 3% no nível 5. O cofre guarda 10 mil moedas por nível."
+      },
+      {
+       "label": "Mestre das Relíquias 5:",
+       "text": "use duas cópias do mesmo acessório. A segunda vale metade do efeito."
+      },
+      {
+       "label": "Máquinas:",
+       "text": "passar o mouse mostra o progresso, o combustível, a entrada e a saída, sem abrir. Com o Mestre das Máquinas, mostra também quanto tempo falta."
+      },
+      {
+       "label": "Quadros na tela:",
+       "text": "os objetivos da história e os itens acompanhados no Compêndio (agora vários de uma vez) têm cada um o seu quadro compacto. Arraste para onde quiser e minimize: fica só o ícone, e um clique abre de novo. O jogo lembra onde você deixou."
+      },
+      {
+       "label": "Recordes dos chefes:",
+       "text": "o Compêndio guarda o seu melhor tempo contra cada chefe, e a vitória solta fogos no lugar da luta (dá para desligar)."
+      },
+      {
+       "label": "Dica do item:",
+       "text": "mostra até quantos cabem na pilha."
+      },
+      {
+       "label": "Mestre da Natureza, colmeias:",
+       "text": "passar o mouse numa colmeia mostra até onde as abelhas polinizam, com um círculo no chão."
+      },
+      {
+       "label": "Colonos:",
+       "text": "a lista da Janela Reino ganhou o filtro \"Traço Bônus\"."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Melhorias",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Mestre dos Reinos 2, acessórios para o grupo:",
+       "text": "os colonos do seu grupo recebem só os números de combate dos seus acessórios (dano, crítico, defesa, velocidade e vida). O acessório que mexe na resiliência fica todo de fora, porque ela é só sua. Trocar de acessório várias vezes seguidas não pesa mais: o grupo recebe a troca em até 5 segundos."
+      },
+      {
+       "label": "Baús:",
+       "text": "o ícone automático acompanha o que os colonos e os funis põem e tiram, e você escolhe de quantos blocos ele aparece (3 a 15). No Compêndio, o botão \"Encontrar\" mostra por 10 segundos o baú mais perto que tem o item, com seta e distância."
+      },
+      {
+       "label": "Rolagem nos baús:",
+       "text": "baús com slots comprados agora mostram a barra de rolagem e o filtro por tipo desde a primeira compra."
+      },
+      {
+       "label": "Fabricar com o assentamento inteiro:",
+       "text": "nova opção para as estações usarem todos os baús do assentamento, respeitando os baús privados. A expansão da vila na Loja também paga com a mochila e os baús."
+      },
+      {
+       "label": "Filtro de Lixo:",
+       "text": "itens encantados ficam com você mesmo quando o tipo está marcado como lixo (dá para desligar). A janela mostra quanto você já vendeu desde que entrou, e um aviso aparece quando as moedas não cabem na mochila."
+      },
+      {
+       "label": "Receitas extras:",
+       "text": "dá para ligar e desligar por tipo (armadilhas, bombas, decoração e acessórios), e chegaram as bombas e as decorações que faltavam."
+      },
+      {
+       "label": "Mestre das Cavernas:",
+       "text": "o Minerador de Veios começa com veios de 8 blocos e cresce a cada nível, até 32 no nível 5. A quebra se espalha por alguns instantes, sem travar. No nível 3, cavelings que carregam minério brilham. A luz dos acessórios agora cresce a cada nível e chega ao máximo no nível 5. A Bolsa do Explorador e o capacete de minerador também iluminam; dá para incluir outros itens no arquivo de opções do mod."
+      },
+      {
+       "label": "Mestre Atirador:",
+       "text": "no nível 3, armas de fogo causam 25% a mais de dano (ajustável)."
+      },
+      {
+       "label": "Mestre da Vitalidade 5:",
+       "text": "ao renascer, o jogo pergunta se você quer voltar onde caiu. Você tem cerca de 30 segundos para responder; sem resposta, fica onde renasceu."
+      },
+      {
+       "label": "Mestre do Loot:",
+       "text": "dá para ajustar a força do multiplicador para cada tipo: bichos, chefes, pedras e minérios, colheita e madeira."
+      },
+      {
+       "label": "Mestre Arcano:",
+       "text": "no nível 3 você já escolhe o encantamento no Mago pelo preço cheio; no 4, pela metade; no 5, de graça. A lista mostra o que cada encantamento dá."
+      },
+      {
+       "label": "XP dos aliados:",
+       "text": "quando um colono do seu grupo de aventura ou um lacaio da Necromancia dá o golpe final, o XP do abate vai para você."
+      },
+      {
+       "label": "Números de dano:",
+       "text": "golpe normal branco, crítico vermelho, que salta e treme na tela (dá para desligar a animação)."
+      },
+      {
+       "label": "Mestre das Máquinas:",
+       "text": "o combustível dura mais em todas as máquinas que queimam algo. Fora de um assentamento, vale o maior nível entre os jogadores perto da máquina. Cada máquina pode voltar ao ritmo normal do jogo nas opções."
+      },
+      {
+       "label": "Mestre do Rancho:",
+       "text": "no nível 4, o bicho de estimação busca os itens do chão para você; no nível 5, dá para montar o thrumbo."
+      },
+      {
+       "label": "Mestre da Natureza:",
+       "text": "passar o mouse em mudas e árvores frutíferas também mostra quanto falta."
+      },
+      {
+       "label": "Mestre dos Reinos 1:",
+       "text": "os colonos ganham mais velocidade em pisos e caminhos a cada nível, de 50% no nível 1 a 100% no nível 5."
+      },
+      {
+       "label": "Mestre dos Reinos 3:",
+       "text": "as lojas têm 1,5 vez o estoque no nível 3, 2 vezes no nível 4 e 3 vezes no nível 5. O que já foi reabastecido continua à venda, mesmo depois de sair do mundo ou perder o bônus."
+      },
+      {
+       "label": "Colonos de combate:",
+       "text": "quem tem traço de combate já escolhe arma e armadura da classe dele, sem você precisar marcar. A sua escolha na Janela Reino continua valendo acima disso."
+      },
+      {
+       "label": "Traços:",
+       "text": "os traços de combate e de trabalho ganharam a faixa roxa \"Bônus\". O colono recém-contratado já chega priorizando o trabalho que combina com o traço dele; depois disso, as prioridades são suas."
+      },
+      {
+       "label": "Aba Produção:",
+       "text": "agora mostra quanto os colonos fazem e quanto gastam de cada item por minuto (colheita, pesca, fabricação e refeições) e em quanto tempo a comida guardada acaba."
+      },
+      {
+       "label": "Mais leve:",
+       "text": "o bônus de piso do Mestre dos Reinos, a polinização do Mestre da Natureza, a luz dos acessórios com vários jogadores na tela, os colonos no ápice do Mestre dos Reinos e os números de dano contínuo gastam menos do jogo."
+      }
+     ],
+     "cat": "qol"
+    },
+    {
+     "heading": "Correções",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Armas com melhorias diferentes na mesma pilha:",
+       "text": "duas armas ou armaduras com o mesmo encantamento e nível de melhoria diferente podiam virar uma pilha só. Agora cada nível de melhoria fica separado."
+      },
+      {
+       "label": "Assentamento dos outros:",
+       "text": "o Minerador em Veio, o Minerador Explosivo e a montaria do Mestre do Rancho não quebram mais blocos nem montam animais num assentamento privado de outro jogador."
+      },
+      {
+       "label": "Renascer onde caiu:",
+       "text": "se o lugar da morte não existe mais (uma incursão já fechada, por exemplo), você renasce no lugar normal. Ao voltar onde caiu, você fica 3 segundos sem levar dano. Num servidor com nível máximo de classe menor que 5, o último nível do Mestre da Vitalidade já dá a vida cheia e o renascer onde caiu."
+      },
+      {
+       "label": "Comida longe de você:",
+       "text": "a comida num baú longe (que ficou um tempo sem ser carregado) agora perde uma unidade por vez que estragou nesse tempo, e não só uma."
+      },
+      {
+       "label": "Incinerador:",
+       "text": "com o Mestre das Máquinas, o incinerador queima sempre o pacote que começou a queimar, e não um pacote de outro espaço."
+      },
+      {
+       "label": "Busca de baús do Compêndio:",
+       "text": "a contagem dos baús por perto não deixa mais de fora os baús ao sul, ficou mais leve e começa pelos baús mais perto."
+      },
+      {
+       "label": "Crédito no chefe:",
+       "text": "o aviso no chat começa por quem mais bateu. O golpe final conta só a vida que faltava ao chefe, e o dano nas partes do corpo de chefes compridos conta para o chefe."
+      },
+      {
+       "label": "Traços dos colonos:",
+       "text": "ligar a opção \"traços combinam com a profissão\" agora vale na hora para todos os colonos que já existem."
+      },
+      {
+       "label": "Fornalha sem lenha:",
+       "text": "com o Mestre das Máquinas, a fornalha trabalhava de graça mesmo sem combustível. Agora ela precisa de lenha, que continua durando mais."
+      },
+      {
+       "label": "Itens iguais que não juntavam:",
+       "text": "um item já multiplicado pelo Mestre do Loot podia não empilhar com os outros. Isso acabou."
+      },
+      {
+       "label": "Ajustes que sumiam ao fechar o mundo:",
+       "text": "o modo de equipamento do assentamento inteiro, o \"Sempre liberar\" dos pedidos de equipamento e os espaços extras de Pedras do Caminho podiam se perder ao sair. Agora ficam guardados."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Bom jogo! 🎮",
+   "short": ""
+  },
+  "en": {
+   "title": "🧭 Update 5.5 - RPG Skills 🧭",
+   "intro": "The features RPG Skills already had got smarter and fairer. Your progress stays the same: classes, level, XP and purchases are kept.",
+   "sections": [
+    {
+     "heading": "New",
+     "icon": "🆕",
+     "items": [
+      {
+       "label": "Missing in the settlement:",
+       "text": "the Realm Window overview gathers what your settlers ask for and still lack, with the names of who is waiting."
+      },
+      {
+       "label": "Trait swap:",
+       "text": "in the settler's new Traits tab, pay coins, get 3 drawn traits and pick one. Each Realm Master level gives a 10% discount, up to 50%. You can also protect traits, so the automatic cleanup never removes them."
+      },
+      {
+       "label": "Wealth Bank:",
+       "text": "with Wealth Master, keep coins in the Shop and earn interest every day: 0.5% at level 1, up to 3% at level 5. The vault holds 10 thousand coins per level."
+      },
+      {
+       "label": "Relic Master 5:",
+       "text": "wear two copies of the same trinket. The second one gives half the effect."
+      },
+      {
+       "label": "Machines:",
+       "text": "hovering a machine shows its progress, fuel, input and output without opening it. With Machine Master, it also shows how much time is left."
+      },
+      {
+       "label": "On-screen panels:",
+       "text": "story objectives and the items you track in the Compendium (now several at once) each have their own compact panel. Drag it anywhere and minimize it: only the icon stays, and one click opens it again. The game remembers where you left it."
+      },
+      {
+       "label": "Boss records:",
+       "text": "the Compendium keeps your best time against each boss, and victory sets off fireworks where you fought (can be turned off)."
+      },
+      {
+       "label": "Item tooltip:",
+       "text": "shows how many fit in a stack."
+      },
+      {
+       "label": "Nature Master, beehives:",
+       "text": "hovering a beehive shows how far its bees pollinate, with a circle on the ground."
+      },
+      {
+       "label": "Settlers:",
+       "text": "the Realm Window list has a new \"Bonus traits\" filter."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Improvements",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Realm Master 2, trinkets for the party:",
+       "text": "settlers in your party get only the combat numbers of your trinkets (damage, critical, armor, speed and health). A trinket that changes resilience is left out entirely, since resilience is yours alone. Swapping trinkets many times in a row no longer weighs on the game: the party gets the change within 5 seconds."
+      },
+      {
+       "label": "Chests:",
+       "text": "the automatic icon follows what settlers and hoppers put in and take out, and you choose from how many tiles it shows (3 to 15). In the Compendium, the \"Find\" button shows the nearest chest holding the item for 10 seconds, with an arrow and the distance."
+      },
+      {
+       "label": "Chest scrolling:",
+       "text": "chests with bought slots now show the scroll bar and the type filter from the first purchase on."
+      },
+      {
+       "label": "Craft with the whole settlement:",
+       "text": "new option that lets crafting stations use every chest in the settlement, respecting private chests. The village expansion in the Shop can also be paid from your backpack and the chests."
+      },
+      {
+       "label": "Trash Filter:",
+       "text": "enchanted items stay with you even when their type is marked as trash (you can turn this off). The window shows how much you have sold since you joined, and a warning appears when the coins do not fit in your backpack."
+      },
+      {
+       "label": "Extra recipes:",
+       "text": "turn them on and off by type (traps, bombs, decorations and trinkets), and the missing bombs and decorations are here."
+      },
+      {
+       "label": "Caverns Master:",
+       "text": "Vein Miner starts with veins of 8 blocks and grows each level, up to 32 at level 5. The breaking is spread over a few moments, with no stutter. At level 3, cavelings carrying ore glow. Trinket light now grows each level and reaches full strength at level 5. The Explorer Satchel and the miner hat also give light; you can add other items in the mod options file."
+      },
+      {
+       "label": "Marksman Master:",
+       "text": "at level 3, guns deal 25% more damage (adjustable)."
+      },
+      {
+       "label": "Vitality Master 5:",
+       "text": "when you respawn, the game asks if you want to return where you fell. You have about 30 seconds to answer; with no answer, you stay where you respawned."
+      },
+      {
+       "label": "Loot Master:",
+       "text": "you can adjust the multiplier strength for each type: creatures, bosses, rocks and ores, harvest and wood."
+      },
+      {
+       "label": "Arcane Master:",
+       "text": "at level 3 you can already choose the enchantment at the Mage for full price; at 4, for half; at 5, for free. The list shows what each enchantment gives."
+      },
+      {
+       "label": "XP from allies:",
+       "text": "when a settler in your adventure party or a Necromancy minion lands the final hit, the kill XP goes to you."
+      },
+      {
+       "label": "Damage numbers:",
+       "text": "normal hits are white and critical hits are red, popping and shaking on screen (the animation can be turned off)."
+      },
+      {
+       "label": "Machine Master:",
+       "text": "fuel lasts longer in every machine that burns something. Outside a settlement, the highest level among players near the machine counts. Each machine can go back to the normal game speed in the options."
+      },
+      {
+       "label": "Ranch Master:",
+       "text": "at level 4, your pet fetches items from the ground for you; at level 5, you can ride the thrumbo."
+      },
+      {
+       "label": "Nature Master:",
+       "text": "hovering saplings and fruit trees also shows how long is left."
+      },
+      {
+       "label": "Realm Master 1:",
+       "text": "settlers gain more speed on floors and paths with each level, from 50% at level 1 to 100% at level 5."
+      },
+      {
+       "label": "Realm Master 3:",
+       "text": "shops hold 1.5 times the stock at level 3, 2 times at level 4 and 3 times at level 5. What was already restocked stays on sale, even after leaving the world or losing the bonus."
+      },
+      {
+       "label": "Combat settlers:",
+       "text": "settlers with a combat trait already pick the weapon and armor of their class without you setting it. Your choice in the Realm Window still comes first."
+      },
+      {
+       "label": "Traits:",
+       "text": "combat and work traits got a purple \"Bonus\" rank. A newly hired settler already arrives prioritizing the job that fits their trait; after that, priorities are yours."
+      },
+      {
+       "label": "Production tab:",
+       "text": "now shows how much of each item your settlers make and use per minute (harvest, fishing, crafting and meals) and how long the stored food will last."
+      },
+      {
+       "label": "Lighter:",
+       "text": "the Realm Master floor bonus, Nature Master pollination, trinket light with several players on screen, settlers at the Realm Master apex and damage-over-time numbers cost the game less."
+      }
+     ],
+     "cat": "qol"
+    },
+    {
+     "heading": "Fixes",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Weapons with different upgrades in one stack:",
+       "text": "two weapons or armor pieces with the same enchantment and a different upgrade level could become a single stack. Now each upgrade level stays separate."
+      },
+      {
+       "label": "Other players' settlements:",
+       "text": "Vein Miner, Explosive Miner and the Ranch Master ride no longer break blocks or ride animals in another player's private settlement."
+      },
+      {
+       "label": "Respawn where you fell:",
+       "text": "if the place where you died no longer exists (a closed incursion, for example), you respawn at the usual spot. When you return where you fell, you take no damage for 3 seconds. On a server with a class level cap below 5, the last level of Vitality Master already gives full health and respawn where you fell."
+      },
+      {
+       "label": "Food far from you:",
+       "text": "food in a faraway chest (one that was not loaded for a while) now loses one unit for each time it spoiled in that time, not just one."
+      },
+      {
+       "label": "Incinerator:",
+       "text": "with Machine Master, the incinerator always burns the stack it started burning, never a stack from another slot."
+      },
+      {
+       "label": "Compendium chest search:",
+       "text": "counting nearby chests no longer leaves out chests to the south, is lighter and starts with the closest chests."
+      },
+      {
+       "label": "Boss credit:",
+       "text": "the chat message starts with whoever hit the most. The final blow only counts the health the boss had left, and damage on the body parts of long bosses counts for the boss."
+      },
+      {
+       "label": "Settler traits:",
+       "text": "turning on \"traits match the profession\" now applies right away to every settler you already have."
+      },
+      {
+       "label": "Furnace without fuel:",
+       "text": "with Machine Master, the furnace worked for free even with no fuel. It now needs wood, which still lasts longer."
+      },
+      {
+       "label": "Equal items that did not stack:",
+       "text": "an item already multiplied by Loot Master could refuse to stack with the others. No more."
+      },
+      {
+       "label": "Settings lost when closing the world:",
+       "text": "the equipment mode of the whole settlement, the \"Always allow\" of gear requests and the extra Waystone slots could be lost on exit. They are now kept."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Have fun! 🎮",
+   "short": ""
+  }
+ },
+ {
+  "version": "5.4",
+  "tag": "new",
+  "tagClass": "major",
+  "tagKey": "changelog.tag.new",
+  "total": 25,
+  "pt": {
+   "title": "🧭 Atualização 5.4 - RPG Skills 🧭",
+   "intro": "Marcadores na tela, montar os animais da fazenda, escolher o encantamento no Mago, chefes que dividem o XP pelo dano e várias classes com recursos novos. Seu progresso continua igual: classes, nível, XP e compras ficam.",
+   "sections": [
+    {
+     "heading": "Novidades",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Marcadores com nome:",
+       "text": "no mapa (M), cada marcador mostra embaixo do ícone o nome que você deu e a distância em blocos, sem precisar passar o mouse."
+      },
+      {
+       "label": "Quadro de marcadores:",
+       "text": "no mapa (M) há um botão novo, Marcadores, com a lista dos seus marcadores do mais perto ao mais longe. Em cada um dá para trocar o nome e o ícone, excluir (com confirmação) e esconder da tela. Há também um botão para criar um marcador onde você está. O quadro abre abaixo dos botões do mapa e pode ser arrastado pelo título."
+      },
+      {
+       "label": "Marcadores na tela:",
+       "text": "todo marcador que você cria no mapa ou no minimapa aparece no mundo, com o ícone em cima, o nome embaixo e a distância embaixo do nome: sobre o lugar, ou preso na borda da tela apontando para ele. No mapa grande, o nome e a distância aparecem embaixo de cada marcador."
+      },
+      {
+       "label": "Marcadores automáticos:",
+       "text": "o mesmo quadro liga e desliga três marcadores que aparecem sozinhos: o baú mais perto com um material que falta para o item acompanhado no Compêndio, os monstros por perto que já passaram da metade das vitórias para liberar um lacaio da Necromancia e o último Altar da Legião que você usou. O marcador do altar aparece também no mapa e no quadro, com um botão para esquecê-lo, e some sozinho quando o altar é recolhido."
+      },
+      {
+       "label": "Mandar a mochila aos baús:",
+       "text": "a tecla de mandar os itens aos baús funciona também com um baú ou uma estação aberta e manda para todos os baús por perto, como com a mochila aberta. Enquanto você não tem um assentamento, os itens só vão para baús colocados por jogadores, e nunca para os baús das construções do mundo."
+      },
+      {
+       "label": "Busca no Reino:",
+       "text": "a lista de colonos ganhou um campo de busca (nome, profissão ou personalidade, sem se preocupar com acentos) e botões à vista para mostrar todos, só quem tem aviso, só os infelizes ou uma profissão por vez, com a contagem de colonos e avisos em cima. A janela abre de novo na mesma seção, com o mesmo filtro e a mesma ordem."
+      },
+      {
+       "label": "Compêndio mais fácil de usar:",
+       "text": "o botão \"?\" ao lado da busca mostra como buscar, e cada exemplo é um botão que já começa a busca para você (feito com um ingrediente, feito numa estação, solto por uma criatura, encontrado num bioma, números do item). Essa ajuda também aparece quando nada está aberto. Nas fichas, novos atalhos levam para a lista de tudo que usa o item, tudo que se faz numa estação e tudo de um bioma. O Compêndio abre de novo na seção, no filtro e na página em que você parou."
+      },
+      {
+       "label": "Aba Produção no Reino:",
+       "text": "a janela de gestão do assentamento ganhou a aba Produção. Enquanto ela está aberta, os baús do assentamento são contados uma vez por minuto e a aba mostra o que está entrando e saindo, com a média dos últimos 10 minutos e o último minuto de cada item."
+      },
+      {
+       "label": "Crédito no chefe:",
+       "text": "o XP de um chefe é dividido pelo dano que cada jogador causou, e quem ajudou leva pelo menos 10%. Ao vencer, o chat mostra quem participou, com a parte de cada um e o tempo da luta."
+      },
+      {
+       "label": "Mestre da Vitalidade ao renascer:",
+       "text": "você volta com 50% da vida mais 10% por nível da classe (vida cheia no nível 5). No nível 5 você também renasce onde caiu."
+      },
+      {
+       "label": "Mestre da Natureza:",
+       "text": "as colmeias com abelhas fertilizam as plantações em volta a cada 10 segundos, e o alcance cresce 1 bloco por nível da classe. Passar o mouse numa plantação mostra quanto falta para ela ficar pronta, já com o bônus da classe."
+      },
+      {
+       "label": "Mestre Arcano nível 5:",
+       "text": "no Mago, o botão de encantar abre a lista dos encantamentos possíveis para o item, e você escolhe qual quer, de graça. O botão \"Surpresa\" mantém o sorteio normal do Mago."
+      },
+      {
+       "label": "Mestre do Rancho, montaria:",
+       "text": "clique com o botão direito numa vaca, touro, porco, javali, galinha, galo, ovelha ou carneiro adulto (sem corda) para montar, e de novo para descer. A velocidade cresce com o nível da classe."
+      },
+      {
+       "label": "Mestre do Rancho nível 3:",
+       "text": "seu bicho de estimação não some mais quando você morre."
+      },
+      {
+       "label": "Filtro de Lixo:",
+       "text": "uma janela com todos os itens do jogo, cada um com o ícone, o nome na cor da raridade e quanto ele rende. Dá para buscar pelo nome, ver só o lixo ou só o que você já pegou, escolher a categoria e a raridade, e marcar ou desmarcar de uma vez tudo o que está na lista. O item marcado some quando você o pega. Ela abre por uma tecla (escolha nos controles), pelo slot de lixo e pelo botão \"Marcar como lixo\" na ficha do item no Compêndio. Quem já usava o filtro de lixo do Safe Haven QOL tem a lista trazida sozinha na primeira vez."
+      },
+      {
+       "label": "Slot de lixo:",
+       "text": "ao lado da lixeira do inventário há um slot com a mesma lixeira e uma moeda. Solte um item nele e ele vai para o Filtro de Lixo e é vendido na hora. Com a mão vazia, o slot abre a janela do filtro. Itens de missão e itens únicos nunca vão para o lixo. Se as moedas não couberem na mochila, nada some: o item fica com você."
+      },
+      {
+       "label": "Lixo vira ouro com o Mestre do Loot:",
+       "text": "o lixo vale 20% do preço de venda por nível da classe (o preço cheio no nível 5). Os itens que não se vendem ganham um valor pela raridade. Sem a classe, o lixo só some. O valor por nível e o de cada raridade podem ser mudados nas opções do mod."
+      },
+      {
+       "label": "Cor do dano por elemento:",
+       "text": "os números do dano contínuo das classes ganham a cor do elemento: sangramento vermelho, fogo laranja, veneno verde, gelo azul-claro e sombra roxa."
+      },
+      {
+       "label": "Tudo nas opções:",
+       "text": "cada recurso novo pode ser desligado nas opções do mod. Com o Safe Haven QOL instalado, os recursos iguais dele ficam desligados enquanto os do RPG Skills estiverem ligados, para nada contar duas vezes. Isso vale também para a informação ao passar o mouse, as cores do dano, a busca de itens nos baús, o painel de produção, o fabricar com os baús do assentamento, o ícone automático do baú e o filtro de lixo."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Correções",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Erro ao levar dano de terrenos de outros mods:",
+       "text": "pisar em grama, chão ou outros terrenos de alguns mods que causam dano podia fechar o jogo com um erro. Agora o dano funciona normalmente."
+      },
+      {
+       "label": "Ritual da Legião interrompido:",
+       "text": "jogando sozinho (ou hospedando a partida), o ritual no Altar da Legião sempre terminava com \"O ritual foi interrompido\" e o lacaio não vinha. Agora ele termina, consome os itens e entrega o lacaio, que é guardado na hora."
+      },
+      {
+       "label": "Dormir passa o dia:",
+       "text": "dormir entre 20h e meia-noite agora acorda você às 8h do dia seguinte, com o dia contado. Antes você acordava às 7h ainda no mesmo dia."
+      },
+      {
+       "label": "Compêndio mais leve:",
+       "text": "abrir o Compêndio pela primeira vez não dá mais pequenos travamentos."
+      },
+      {
+       "label": "Suas escolhas no servidor:",
+       "text": "num servidor, esconder um marcador, acompanhar um item no Compêndio ou marcar lixo não troca mais as opções do servidor pelas suas, e a sua lista de lixo, os marcadores escondidos e a vista do Compêndio e do Reino continuam sendo os seus."
+      },
+      {
+       "label": "Partes que não sumiam:",
+       "text": "em algumas janelas e no painel dos lacaios, textos, botões e ícones que deviam sumir continuavam na tela por cima de outros. Agora eles somem quando devem."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Bom jogo! 🎮",
+   "short": ""
+  },
+  "en": {
+   "title": "🧭 Update 5.4 - RPG Skills 🧭",
+   "intro": "Markers on screen, riding farm animals, choosing the enchantment at the Mage, bosses that split XP by damage and new features for several classes. Your progress stays the same: classes, level, XP and purchases are kept.",
+   "sections": [
+    {
+     "heading": "New",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Named markers:",
+       "text": "on the map (M), each marker shows the name you gave it and the distance in tiles under its icon, no hovering needed."
+      },
+      {
+       "label": "Markers panel:",
+       "text": "the map (M) has a new Markers button, with your markers listed from closest to farthest. For each one you can change the name and icon, delete it (with a confirmation) and hide it from the screen. There is also a button to create a marker where you stand. The panel opens below the map buttons and can be dragged by its title."
+      },
+      {
+       "label": "Markers on screen:",
+       "text": "every marker you create on the map or the minimap shows in the world, with the icon on top, the name below it and the distance below the name: over the spot, or stuck to the screen edge pointing at it. On the big map, the name and distance show below each marker."
+      },
+      {
+       "label": "Automatic markers:",
+       "text": "the same panel turns on and off three markers that appear by themselves: the closest chest with a material missing for the item tracked in the Compendium, nearby monsters past half the wins needed to unlock a Necromancy minion, and the last Legion Altar you used. The altar marker also shows on the map and in the panel, with a button to forget it, and goes away by itself when the altar is picked up."
+      },
+      {
+       "label": "Sending your bag to chests:",
+       "text": "the key that sends your items to chests also works with a chest or a station open and sends to every chest nearby, like with the inventory open. While you have no settlement, items only go to chests placed by players, never to the chests of world structures."
+      },
+      {
+       "label": "Search in the Kingdom:",
+       "text": "the settler list got a search box (name, job or trait, accents don't matter) and buttons in plain sight to show everyone, only those with warnings, only the unhappy ones or one job at a time, with the settler and warning count on top. The window opens again on the same section, with the same filter and order."
+      },
+      {
+       "label": "Easier Compendium:",
+       "text": "the \"?\" button next to the search shows how to search, and each example is a button that starts the search for you (made with an ingredient, made at a station, dropped by a creature, found in a biome, item numbers). This help also shows when nothing is open. On the pages, new shortcuts list everything that uses the item, everything made at a station and everything from a biome. The Compendium opens again on the section, filter and page where you left it."
+      },
+      {
+       "label": "Production tab in the Kingdom:",
+       "text": "the settlement management window got a Production tab. While it is open, the settlement's chests are counted once a minute and the tab shows what is coming in and going out, with the average of the last 10 minutes and the last minute for each item."
+      },
+      {
+       "label": "Boss credit:",
+       "text": "a boss's XP is split by the damage each player dealt, and anyone who helped gets at least 10%. On victory, the chat shows who took part, with each share and the fight time."
+      },
+      {
+       "label": "Vitality Master on respawn:",
+       "text": "you come back with 50% health plus 10% per class level (full health at level 5). At level 5 you also respawn where you fell."
+      },
+      {
+       "label": "Nature Master:",
+       "text": "beehives with bees fertilize the crops around them every 10 seconds, and the range grows 1 tile per class level. Hovering a crop shows how long until it is ready, with the class bonus included."
+      },
+      {
+       "label": "Arcane Master level 5:",
+       "text": "at the Mage, the enchant button opens the list of enchantments possible for the item, and you pick the one you want, for free. The \"Surprise me\" button keeps the Mage's normal roll."
+      },
+      {
+       "label": "Ranch Master, riding:",
+       "text": "right-click an adult cow, bull, pig, boar, chicken, rooster, sheep or ram (not on a rope) to ride it, and again to get off. The speed grows with the class level."
+      },
+      {
+       "label": "Ranch Master level 3:",
+       "text": "your pet no longer disappears when you die."
+      },
+      {
+       "label": "Trash Filter:",
+       "text": "a window with every item in the game, each with its icon, its name in the rarity color and how much it is worth. You can search by name, show only the trash or only what you have already found, pick the category and rarity, and mark or unmark everything on the list at once. A marked item vanishes when you pick it up. It opens with a key (set it in the controls), from the trash slot and from the \"Mark as trash\" button on the item page in the Compendium. If you already used the Safe Haven QOL trash filter, your list is brought over on its own the first time."
+      },
+      {
+       "label": "Trash slot:",
+       "text": "next to the inventory trash can there is a slot with the same trash can and a coin. Drop an item on it and it goes to the Trash Filter and is sold right away. With an empty hand, the slot opens the filter window. Quest items and unique items never go to the trash. If the coins don't fit in your bag, nothing is lost: the item stays with you."
+      },
+      {
+       "label": "Trash turns into gold with the Loot Master:",
+       "text": "trash is worth 20% of its selling price per class level (the full price at level 5). Items that can't be sold get a value by rarity. Without the class, trash just vanishes. The value per level and the value of each rarity can be changed in the mod options."
+      },
+      {
+       "label": "Damage color by element:",
+       "text": "the damage-over-time numbers from classes take the element's color: bleeding red, fire orange, poison green, ice light blue and shadow purple."
+      },
+      {
+       "label": "Everything in the options:",
+       "text": "each new feature can be turned off in the mod options. With Safe Haven QOL installed, its matching features stay off while the RPG Skills ones are on, so nothing counts twice. This also covers the hover info, the damage colors, finding items in chests, the production panel, crafting from the settlement chests, the automatic chest icon and the trash filter."
+      }
+     ],
+     "cat": "novo"
+    },
+    {
+     "heading": "Fixes",
+     "icon": "🐞",
+     "items": [
+      {
+       "label": "Crash when hurt by terrain from other mods:",
+       "text": "stepping on grass, floors or other damaging terrain from some mods could close the game with an error. Damage from them now works normally."
+      },
+      {
+       "label": "Legion ritual interrupted:",
+       "text": "when playing alone (or hosting the game), the ritual at the Legion Altar always ended with \"The ritual was interrupted\" and no minion came. Now it finishes, uses up the items and gives you the minion, which is saved right away."
+      },
+      {
+       "label": "Sleeping passes the day:",
+       "text": "sleeping between 8 PM and midnight now wakes you at 8 AM on the next day, with the day counted. Before, you woke at 7 AM still on the same day."
+      },
+      {
+       "label": "Lighter Compendium:",
+       "text": "opening the Compendium for the first time no longer causes small stutters."
+      },
+      {
+       "label": "Your choices on a server:",
+       "text": "on a server, hiding a marker, tracking an item in the Compendium or marking trash no longer swaps the server options for yours, and your trash list, hidden markers and Compendium and Kingdom views stay your own."
+      },
+      {
+       "label": "Parts that didn't go away:",
+       "text": "in some windows and in the minion panel, texts, buttons and icons that should go away stayed on screen on top of others. Now they go away when they should."
+      }
+     ],
+     "cat": "correcao"
+    }
+   ],
+   "note": "Have fun! 🎮",
+   "short": ""
+  }
+ },
+ {
+  "version": "5.3",
+  "tag": "new",
+  "tagClass": "major",
+  "tagKey": "changelog.tag.new",
+  "total": 6,
+  "pt": {
+   "title": "🤝 Atualização 5.3 - RPG Skills 🤝",
+   "intro": "A nova classe Mestre das Legiões, lacaios da Necromancia que viraram fantasmas e a tecla de organizar arrumando mochila e baú de uma vez. Seu progresso continua igual: classes, nível, XP e compras ficam.",
+   "sections": [
+    {
+     "heading": "Novidades",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "Nova classe Mestre das Legiões:",
+       "text": "os lacaios de invocação do jogo (das armas, de outros itens e dos conjuntos de armadura, 41 no total) viram uma Legião permanente. Eles lutam ao seu lado, sobem até o nível 100, ganham Maestria e voltam sozinhos depois de cair. A classe dá 2 vagas por nível (até 10) e cada tipo pode ter até 5 cópias."
+      },
+      {
+       "label": "Altar da Legião:",
+       "text": "um altar novo, feito na Mesa de Trabalho (30 Pedra, 10 Madeira e 5 Lingote de Ouro), que guarda itens como um baú. Ponha nele o item que invoca o lacaio e os materiais dele, leve o altar ao bioma de origem e aperte E: o ritual dura uns 3 segundos e o lacaio surge já lutando. Os itens só somem no fim; se o ritual for interrompido, nada se perde. Quando falta algo, o aviso em cima do altar mostra o quê."
+      },
+      {
+       "label": "Aba Legião no painel:",
+       "text": "lista todos os lacaios por família, com o que cada um pede e o bioma, e deixa marcar o alvo do ritual. Seus lacaios aparecem com nível e XP, e você pode chamar, guardar, dispensar e dar Maestria. Necromancia e Legião ganharam uma troca rápida no topo das duas abas, e há uma tecla própria (sem tecla padrão) em Controles."
+      },
+      {
+       "label": "Nível máximo 175:",
+       "text": "com a classe nova, o nível máximo sobe para 175. Quem tinha o teto automático antigo nas opções sobe junto."
+      },
+      {
+       "label": "Lacaios fantasmas:",
+       "text": "os lacaios da Necromancia agora são espíritos de verdade: ficam translúcidos e atravessam paredes, portas e objetos para seguir você, sem ficar presos atrás de nada. Quem preferir os lacaios sólidos de antes pode desligar nas opções do mod."
+      },
+      {
+       "label": "Organizar mochila e baú juntos:",
+       "text": "com um baú aberto, a tecla de organizar arruma o baú e também a sua mochila, como faz quando não há baú aberto. Dá para voltar ao jeito antigo nas opções do mod."
+      }
+     ],
+     "cat": "novo"
+    }
+   ],
+   "note": "Bom jogo! 🎮",
+   "short": ""
+  },
+  "en": {
+   "title": "🤝 Update 5.3 - RPG Skills 🤝",
+   "intro": "The new Legion Master class, Necromancy minions that became ghosts and the sort key tidying your backpack and chest at once. Your progress stays the same: classes, level, XP and purchases are kept.",
+   "sections": [
+    {
+     "heading": "New",
+     "icon": "✨",
+     "items": [
+      {
+       "label": "New Legion Master class:",
+       "text": "the game's summon minions (from weapons, other items and armor sets, 41 in total) become a permanent Legion. They fight by your side, level up to 100, earn Mastery and come back on their own after falling. The class gives 2 slots per level (up to 10) and each kind can have up to 5 copies."
+      },
+      {
+       "label": "Legion Altar:",
+       "text": "a new altar, made at the Workstation (30 Stone, 10 Wood and 5 Gold Bar), that stores items like a chest. Put the summoning item and its materials in it, take the altar to the minion's home biome and press E: the ritual takes about 3 seconds and the minion appears already fighting. Items are only used at the end; if the ritual is interrupted, nothing is lost. When something is missing, the tip above the altar tells you what."
+      },
+      {
+       "label": "Legion tab in the panel:",
+       "text": "lists every minion by family, with what each one needs and its biome, and lets you mark the ritual target. Your minions show their level and XP, and you can call, store, dismiss and give Mastery. Necromancy and Legion got a quick switch at the top of both tabs, and there is a key of its own (unbound by default) in Controls."
+      },
+      {
+       "label": "Max level 175:",
+       "text": "with the new class, the max level goes up to 175. If your options had the old automatic cap, it goes up too."
+      },
+      {
+       "label": "Ghost minions:",
+       "text": "Necromancy minions are now real spirits: they are see-through and pass through walls, doors and objects to follow you, never getting stuck behind anything. If you prefer the old solid minions, turn it off in the mod options."
+      },
+      {
+       "label": "Sort backpack and chest together:",
+       "text": "with a chest open, the sort key tidies the chest and your backpack too, like it does with no chest open. You can switch back to the old way in the mod options."
+      }
+     ],
+     "cat": "novo"
+    }
+   ],
+   "note": "Have fun! 🎮",
+   "short": ""
+  }
+ },
+ {
   "version": "5.2",
   "tag": "new",
   "tagClass": "major",

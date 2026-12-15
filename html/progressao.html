@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>XP e Níveis - RPG Skills</title>
-  <meta name="description" content="Como o XP funciona no RPG Skills: curva até o nível 170, XP de cada zona, chefes, vila, morte, XP em equipe e uma calculadora.">
+  <meta name="description" content="Como o XP funciona no RPG Skills: curva até o nível 175, XP de cada zona, chefes, vila, morte, XP em equipe e uma calculadora.">
   <meta name="theme-color" content="#0b0915">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -100,8 +100,8 @@
           <p class="sobre"><span lang="pt-BR">Curva de níveis</span><span lang="en">Level curve</span></p>
           <h2><span lang="pt-BR">Cada nível pede <span class="n">10.000</span> XP a mais</span><span lang="en">Each level needs <span class="n">10,000</span> XP more</span></h2>
           <p>
-            <span lang="pt-BR">Para sair do nível <strong>N</strong> e chegar ao próximo, você precisa de <code>10.000 × N</code> XP: 10 mil no nível 1, 500 mil no nível 50, 1,69 milhão no nível 169. O nível máximo é <strong>170</strong>, que dá exatamente os 170 pontos das 34 classes que usam pontos (o Mestre Corrompido sobe sozinho, com os chefes corrompidos).</span>
-            <span lang="en">To go from level <strong>N</strong> to the next, you need <code>10,000 × N</code> XP: 10k at level 1, 500k at level 50, 1.69 million at level 169. Max level is <strong>170</strong>, exactly the 170 points of the 34 classes that use points (the Corrupted Master levels up on its own, from the corrupted bosses).</span>
+            <span lang="pt-BR">Para sair do nível <strong>N</strong> e chegar ao próximo, você precisa de <code>10.000 × N</code> XP: 10 mil no nível 1, 500 mil no nível 50, 1,74 milhão no nível 174. O nível máximo é <strong>175</strong> (desde a 5.3), que dá exatamente os 175 pontos das 35 classes que usam pontos (o Mestre Corrompido sobe sozinho, com os chefes corrompidos).</span>
+            <span lang="en">To go from level <strong>N</strong> to the next, you need <code>10,000 × N</code> XP: 10k at level 1, 500k at level 50, 1.74 million at level 174. Max level is <strong>175</strong> (since 5.3), exactly the 175 points of the 35 classes that use points (the Corrupted Master levels up on its own, from the corrupted bosses).</span>
           </p>
           <p>
             <span lang="pt-BR">Todo XP é arredondado para múltiplos de 5. Ao subir de nível, aparecem fogos de artifício (dá para desligar).</span>
@@ -113,7 +113,7 @@
           <ul class="valores">
             <li><span><span lang="pt-BR">Nível 1 → 2</span><span lang="en">Level 1 → 2</span></span><b>10.000</b></li>
             <li><span><span lang="pt-BR">Nível 100 → 101</span><span lang="en">Level 100 → 101</span></span><b>1.000.000</b></li>
-            <li><span><span lang="pt-BR">Total até o nível 170</span><span lang="en">Total to level 170</span></span><b>143.650.000</b></li>
+            <li><span><span lang="pt-BR">Total até o nível 175</span><span lang="en">Total to level 175</span></span><b>143.650.000</b></li>
           </ul>
         </div>
       </div>
@@ -134,7 +134,7 @@
           <div class="cartao">
             <div class="cartao__icone"><img src="../assets/classes/mestre_colossal.webp" alt="" width="36" height="36"></div>
             <h3><span lang="pt-BR">Mini-chefes e chefes</span><span lang="en">Mini-bosses &amp; bosses</span></h3>
-            <p><span lang="pt-BR">Mini-chefe: XP da zona <strong>+100</strong>. Chefe: <strong>300 + 100 a cada 10 níveis</strong> seus (no nível 100, 1.300 XP). Os chefes corrompidos também dão XP de chefe.</span><span lang="en">Mini-boss: zone XP <strong>+100</strong>. Boss: <strong>300 + 100 per 10 of your levels</strong> (1,300 XP at level 100). Corrupted bosses give boss XP too.</span></p>
+            <p><span lang="pt-BR">Mini-chefe: XP da zona <strong>+100</strong>. Chefe: <strong>300 + 100 a cada 10 níveis</strong> seus (no nível 100, 1.300 XP). Os chefes corrompidos também dão XP de chefe. <strong>Desde a 5.4</strong>, o XP do chefe é dividido pelo dano de cada jogador (quem ajudou leva pelo menos 10%), e o chat mostra a parte de cada um e o tempo da luta.</span><span lang="en">Mini-boss: zone XP <strong>+100</strong>. Boss: <strong>300 + 100 per 10 of your levels</strong> (1,300 XP at level 100). Corrupted bosses give boss XP too. <strong>Since 5.4</strong>, boss XP is split by each player's damage (helpers get at least 10%), and the chat shows each share and the fight time.</span></p>
           </div>
           <div class="cartao">
             <div class="cartao__icone"><img src="../assets/classes/mestre_das_cavernas.webp" alt="" width="36" height="36"></div>
@@ -192,7 +192,7 @@
         </div>
         <div class="cartao">
           <h3><span lang="pt-BR">XP em equipe</span><span lang="en">Team XP</span></h3>
-          <p><span lang="pt-BR">Jogadores do mesmo time num raio de <strong>24 blocos</strong> dividem o XP de combate em partes iguais. O XP da vila também pode ser dividido. Tudo isso pode ser ligado, desligado e ajustado.</span><span lang="en">Players on the same team within <strong>24 tiles</strong> split combat XP equally. Settlement XP can be shared too. All of this can be toggled and tuned.</span></p>
+          <p><span lang="pt-BR">Jogadores do mesmo time num raio de <strong>24 blocos</strong> dividem o XP de combate em partes iguais. O XP da vila também pode ser dividido. Tudo isso pode ser ligado, desligado e ajustado. Desde a 5.5, quando um colono do seu grupo de aventura ou um lacaio da Necromancia dá o golpe final, o XP do abate vai para você.</span><span lang="en">Players on the same team within <strong>24 tiles</strong> split combat XP equally. Settlement XP can be shared too. All of this can be toggled and tuned. Since 5.5, when a settler in your adventure party or a Necromancy minion lands the killing blow, the kill XP goes to you.</span></p>
         </div>
       </div>
     </section>
