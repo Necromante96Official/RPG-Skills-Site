@@ -6,3 +6,7 @@ Thumbs.db
 _*.py
 __pycache__/
 .temp/
+
+# Ferramentas locais (ficam fora do GitHub)
+tools/
+AtualizarSite.bat
